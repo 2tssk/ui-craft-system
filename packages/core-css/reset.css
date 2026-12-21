@@ -18,6 +18,8 @@ body {
   min-height: 100vh;
   background-color: var(--surface-page);
   color: var(--fg-primary);
+  font-family: var(--font-sans);
+  line-height: 1.55;
   font-size: var(--density-font-size, 14px);
   transition: background-color var(--duration-base) var(--ease-standard),
     color var(--duration-base) var(--ease-standard);

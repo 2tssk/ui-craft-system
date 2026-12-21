@@ -75,6 +75,9 @@ const store = createStore({
     ? safeStorageGet('uicraft-theme', 'teal')
     : 'teal',
   density: safeStorageGet('uicraft-density', 'comfortable'),
+  font: ['modern', 'friendly', 'editorial', 'technical'].includes(safeStorageGet('uicraft-font', ''))
+    ? safeStorageGet('uicraft-font', 'modern')
+    : 'modern',
   sound: false,
   viewport: 'desktop',
   tickets: ITSM_TICKETS,
@@ -130,8 +133,10 @@ function applyAppearance(state) {
   html.classList.toggle('dark', state.mode === 'dark');
   html.dataset.theme = state.theme;
   html.dataset.density = state.density;
+  html.dataset.font = state.font;
   document.getElementById('themeSelect').value = state.theme;
   document.getElementById('densitySelect').value = state.density;
+  document.getElementById('fontSelect').value = state.font;
   document.getElementById('modeToggleBtn').textContent = state.mode === 'dark' ? 'Light' : 'Dark';
   document.getElementById('soundToggleBtn').textContent = state.sound ? 'Sound' : 'Muted';
   UISound.enabled = state.sound;
@@ -779,6 +784,10 @@ document.addEventListener('click', (e) => {
   handlers[action]?.();
 });
 
+document.getElementById('fontSelect').addEventListener('change', (e) => {
+  safeStorageSet('uicraft-font', e.target.value);
+  store.setState({ font: e.target.value });
+});
 document.getElementById('themeSelect').addEventListener('change', (e) => {
   safeStorageSet('uicraft-theme', e.target.value);
   store.setState({ theme: e.target.value });

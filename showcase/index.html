@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="th" data-theme="teal" data-density="comfortable">
+<html lang="th" data-theme="teal" data-density="comfortable" data-font="modern">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>UI Craft System v3.0 — Clean Soft Craft</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../packages/core-css/tokens.css" />
   <link rel="stylesheet" href="../packages/core-css/reset.css" />
   <link rel="stylesheet" href="../packages/core-css/utilities.css" />
@@ -33,6 +33,12 @@
       </nav>
 
       <div class="controls">
+        <select id="fontSelect" class="control-select" aria-label="เลือกชุดฟอนต์">
+          <option value="modern" selected>Modern (Inter + IBM Plex)</option>
+          <option value="friendly">Friendly (Jakarta + Noto)</option>
+          <option value="editorial">Editorial (DM Sans + Sarabun)</option>
+          <option value="technical">Technical (Space + Noto)</option>
+        </select>
         <select id="themeSelect" class="control-select" aria-label="เลือกธีมสี">
           <option value="teal">Deep Teal</option>
           <option value="slate">Soft Slate</option>

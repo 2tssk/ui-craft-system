@@ -88,6 +88,12 @@
       "mono": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace"
     }
   },
+  "fonts": {
+    "modern": "\"Inter\", \"IBM Plex Sans Thai\", \"Noto Sans Thai\", system-ui, -apple-system, sans-serif",
+    "friendly": "\"Plus Jakarta Sans\", \"Noto Sans Thai\", system-ui, -apple-system, sans-serif",
+    "editorial": "\"DM Sans\", \"Sarabun\", \"Noto Sans Thai\", system-ui, -apple-system, sans-serif",
+    "technical": "\"Space Grotesk\", \"Noto Sans Thai\", system-ui, -apple-system, sans-serif"
+  },
   "semantic": {
     "light": {
       "surface.page": "{primitive.color.gray.50}",

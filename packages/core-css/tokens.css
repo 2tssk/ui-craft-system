@@ -198,3 +198,19 @@ html.dark[data-theme="teal"] {
   --density-row-height: 32px;
   --density-font-size: 12px;
 }
+
+html[data-font="modern"] {
+  --font-sans: "Inter", "IBM Plex Sans Thai", "Noto Sans Thai", system-ui, -apple-system, sans-serif;
+}
+
+html[data-font="friendly"] {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Thai", system-ui, -apple-system, sans-serif;
+}
+
+html[data-font="editorial"] {
+  --font-sans: "DM Sans", "Sarabun", "Noto Sans Thai", system-ui, -apple-system, sans-serif;
+}
+
+html[data-font="technical"] {
+  --font-sans: "Space Grotesk", "Noto Sans Thai", system-ui, -apple-system, sans-serif;
+}
