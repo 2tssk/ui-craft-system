@@ -11,7 +11,7 @@ export function mountSidebar(container, { items = [], activeId = '', onSelect = 
     container.innerHTML = `
       <aside class="sidebar ${collapsed ? 'is-collapsed' : ''}" aria-label="Sidebar navigation">
         <div class="sidebar-head">
-          <span class="eyebrow-tech sidebar-label">NAV // SHELL</span>
+          <span class="eyebrow-soft sidebar-label">Navigation</span>
           <button type="button" class="btn btn-ghost btn-icon" data-sb-toggle aria-label="พับหรือขยายเมนู">${collapsed ? '»' : '«'}</button>
         </div>
         <div class="sidebar-group-label">WORKSPACE</div>

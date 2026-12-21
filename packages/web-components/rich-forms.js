@@ -188,7 +188,7 @@ export function mountDropzone(container, { accept = ['.png', '.jpg', '.pdf', '.j
     container.innerHTML = `
       <div>
         <div class="dropzone" data-dz-area role="button" tabindex="0" aria-label="ลากไฟล์มาวางหรือคลิกเพื่อเลือกไฟล์">
-          <div class="eyebrow-tech">DROPZONE // ${escapeHtml(accept.join(' '))} (MAX ${maxSizeMB}MB)</div>
+          <div class="eyebrow-soft">Upload Files · ${escapeHtml(accept.join(' '))} (Max ${maxSizeMB}MB)</div>
           <p class="muted mt-2" style="font-size:0.84rem">ลากไฟล์มาวางที่นี่ หรือคลิกเพื่อเลือกไฟล์</p>
           <input type="file" data-dz-input hidden multiple accept="${escapeHtml(accept.join(','))}" />
         </div>

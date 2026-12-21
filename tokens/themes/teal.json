@@ -1,0 +1,20 @@
+{
+  "name": "teal",
+  "label": "Deep Teal",
+  "light": {
+    "accent": "#0f766e",
+    "accent.hover": "#0d9488",
+    "accent.subtle": "#e6f4f2",
+    "accent.fg": "#ffffff",
+    "focus.ring": "rgba(15, 118, 110, 0.22)",
+    "dropzone.bg": "#f0f9f8"
+  },
+  "dark": {
+    "accent": "#14b8a6",
+    "accent.hover": "#2dd4bf",
+    "accent.subtle": "rgba(20, 184, 166, 0.14)",
+    "accent.fg": "#042f2e",
+    "focus.ring": "rgba(20, 184, 166, 0.28)",
+    "dropzone.bg": "rgba(20, 184, 166, 0.08)"
+  }
+}

@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="th" class="dark" data-theme="industrial" data-density="comfortable">
+<html lang="th" data-theme="teal" data-density="comfortable">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>UI Craft System v3.0 — Component &amp; Graphics Catalog</title>
+  <title>UI Craft System v3.0 — Clean Soft Craft</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../packages/core-css/tokens.css" />
   <link rel="stylesheet" href="../packages/core-css/reset.css" />
   <link rel="stylesheet" href="../packages/core-css/utilities.css" />
@@ -17,47 +17,40 @@
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <span class="brand-mark" aria-hidden="true">■</span>
+        <span class="brand-mark" aria-hidden="true">U</span>
         <div class="brand-meta">
-          <strong class="brand-title">UI CRAFT</strong>
-          <span class="brand-sub">SYS // v3.0</span>
+          <strong class="brand-title">UI Craft</strong>
+          <span class="brand-sub">v3.0</span>
         </div>
       </div>
 
       <nav class="tabs" role="tablist" aria-label="หมวดหมู่ตัวอย่าง">
-        <button class="tab-btn active" role="tab" aria-selected="true" data-action="switch-tab" data-tab="overview">
-          <span class="tab-idx">01</span> Web &amp; Shell
-        </button>
-        <button class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="enterprise">
-          <span class="tab-idx">02</span> Enterprise &amp; Data
-        </button>
-        <button class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="forms">
-          <span class="tab-idx">03</span> Forms &amp; Overlays
-        </button>
-        <button class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="game">
-          <span class="tab-idx">04</span> Game &amp; Media
-        </button>
-        <button class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="tokens">
-          <span class="tab-idx">05</span> Tokens
-        </button>
+        <button class="tab-btn active" role="tab" aria-selected="true" data-action="switch-tab" data-tab="overview">Web &amp; Shell</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="enterprise">Enterprise &amp; Data</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="forms">Forms &amp; Overlays</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="game">Game &amp; Media</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="tokens">Tokens</button>
       </nav>
 
       <div class="controls">
         <select id="themeSelect" class="control-select" aria-label="เลือกธีมสี">
-          <option value="industrial">Industrial</option>
-          <option value="swiss">Swiss Red</option>
-          <option value="tactical">Acid Lime</option>
-          <option value="mono">Mono</option>
+          <option value="teal">Deep Teal</option>
+          <option value="slate">Soft Slate</option>
+          <option value="ocean">Ocean Blue</option>
+          <option value="forest">Sage Green</option>
         </select>
         <select id="densitySelect" class="control-select" aria-label="เลือกความหนาแน่น UI">
           <option value="spacious">Spacious</option>
           <option value="comfortable" selected>Comfortable</option>
           <option value="compact">Compact</option>
-          <option value="hud-dense">HUD Dense</option>
+          <option value="hud-dense">Compact+</option>
         </select>
-        <button class="btn btn-secondary btn-icon" data-action="toggle-sound" id="soundToggleBtn" aria-label="เปิดหรือปิดเสียง UI" title="Audio feedback">OFF</button>
-        <button class="btn btn-secondary btn-icon" data-action="toggle-mode" id="modeToggleBtn" aria-label="สลับโหมดสว่างหรือมืด" title="Dark / Light">LHT</button>
-        <button class="btn btn-secondary mono-btn" data-action="open-command" aria-label="เปิด Command Palette">⌘K</button>
+        <button class="btn btn-secondary btn-icon" data-action="toggle-sound" id="soundToggleBtn" aria-label="เปิดหรือปิดเสียง UI" title="Audio feedback">Muted</button>
+        <button class="btn btn-secondary btn-icon" data-action="toggle-mode" id="modeToggleBtn" aria-label="สลับโหมดสว่างหรือมืด" title="Dark / Light">Dark</button>
+        <button class="search-pill" data-action="open-command" aria-label="เปิด Command Palette">
+          <span>Search…</span>
+          <kbd class="pill-kbd">⌘K</kbd>
+        </button>
       </div>
     </div>
   </header>
@@ -67,7 +60,7 @@
     <section id="panel-overview" class="tab-panel active" role="tabpanel">
       <div class="hero-split">
         <div class="hero-main">
-          <div class="eyebrow-tech">01 // FULL-STACK DESIGN SYSTEM &amp; GRAPHICS CATALOG</div>
+          <div class="eyebrow-soft">Cross-Platform Design System</div>
           <h1>Token เดียว คอมไพล์ใช้ได้ทั้ง Web, Enterprise และ Game HUD</h1>
           <p class="hero-sub">
             ขยายสู่ v3.0 ครบ 5 หมวด: App Shell, Zero-Dependency SVG Charts, Rich Forms, Overlays &amp; Tree/Timeline,
@@ -75,33 +68,33 @@
           </p>
           <div class="hero-actions">
             <button class="btn btn-primary" data-action="open-modal">เปิด A11y Modal</button>
-            <button class="text-link-btn" data-action="switch-tab" data-tab="forms">ดู Forms &amp; Overlays →</button>
+            <button class="btn btn-secondary" data-action="switch-tab" data-tab="forms">ดู Forms &amp; Overlays</button>
             <button class="text-link-btn" data-action="switch-tab" data-tab="game">ลอง Game &amp; Media →</button>
           </div>
         </div>
 
         <aside class="hero-spec" aria-label="สเปกของระบบ">
-          <div class="spec-head">SPECIFICATION // BUILD</div>
+          <div class="spec-head">System Overview</div>
           <dl class="spec-table">
-            <div class="spec-row"><dt>VERSION</dt><dd class="tabular-nums">3.0.0</dd></div>
-            <div class="spec-row"><dt>TARGETS</dt><dd class="tabular-nums">4 (CSS/USS/GD/TW)</dd></div>
-            <div class="spec-row"><dt>THEMES</dt><dd class="tabular-nums">4 PRESETS</dd></div>
-            <div class="spec-row"><dt>SVG CHARTS</dt><dd class="tabular-nums">5 MODULES</dd></div>
-            <div class="spec-row"><dt>CONTRAST</dt><dd class="tabular-nums">WCAG 2.1 AA</dd></div>
-            <div class="spec-row"><dt>DEPS</dt><dd class="tabular-nums">0 EXTERNAL</dd></div>
+            <div class="spec-row"><dt>Version</dt><dd class="mono-num">3.0.0</dd></div>
+            <div class="spec-row"><dt>Targets</dt><dd class="mono-num">4 (CSS/USS/GD/TW)</dd></div>
+            <div class="spec-row"><dt>Themes</dt><dd class="mono-num">4 Presets</dd></div>
+            <div class="spec-row"><dt>SVG Charts</dt><dd class="mono-num">5 Modules</dd></div>
+            <div class="spec-row"><dt>Contrast</dt><dd class="mono-num">WCAG 2.1 AA</dd></div>
+            <div class="spec-row"><dt>Dependencies</dt><dd class="mono-num">0 External</dd></div>
           </dl>
         </aside>
       </div>
 
-      <div class="hairline-section mt-6">
-        <div class="eyebrow-tech">APP SHELL // SIDEBAR · BREADCRUMBS · STEPPER · PAGINATION</div>
-        <h2 class="mt-2">Collapsible Sidebar &amp; Navigation</h2>
+      <div class="section-block mt-6">
+        <div class="eyebrow-soft">Navigation &amp; App Shell</div>
+        <h2 class="mt-1">Collapsible Sidebar &amp; Navigation</h2>
         <div class="app-shell-demo mt-4">
           <div id="sidebarDemo"></div>
           <div class="app-shell-main">
             <div id="breadcrumbsDemo"></div>
             <div>
-              <div class="eyebrow-tech">WIZARD // STEPPER</div>
+              <div class="eyebrow-soft">Progress Stepper</div>
               <div id="stepperDemo" class="mt-2"></div>
             </div>
             <div id="paginationDemo"></div>
@@ -111,13 +104,13 @@
 
       <div class="section-header">
         <div>
-          <div class="eyebrow-tech">VIEWPORT // ADAPTIVE</div>
+          <div class="eyebrow-soft">Adaptive Layout</div>
           <h2>Responsive Portfolio Grid</h2>
         </div>
         <div class="viewport-bar" role="group" aria-label="เลือกขนาดหน้าจอจำลอง">
-          <button class="btn btn-secondary active" data-action="set-viewport" data-size="desktop">100% DESK</button>
-          <button class="btn btn-secondary" data-action="set-viewport" data-size="tablet">768PX TAB</button>
-          <button class="btn btn-secondary" data-action="set-viewport" data-size="mobile">375PX MOB</button>
+          <button class="btn btn-secondary active" data-action="set-viewport" data-size="desktop">Desktop</button>
+          <button class="btn btn-secondary" data-action="set-viewport" data-size="tablet">Tablet (768px)</button>
+          <button class="btn btn-secondary" data-action="set-viewport" data-size="mobile">Mobile (375px)</button>
         </div>
       </div>
 
@@ -125,54 +118,54 @@
         <div id="portfolioGrid" class="hairline-grid portfolio-bento"></div>
       </div>
 
-      <div class="hairline-section mt-6">
-        <div class="eyebrow-tech">PRIMITIVES // MATRIX</div>
-        <h3 class="mt-2">Button Matrix &amp; Custom Elements</h3>
+      <div class="surface-card mt-6">
+        <div class="eyebrow-soft">Primitives</div>
+        <h3 class="mt-1">Button Matrix &amp; Custom Elements</h3>
         <div class="primitive-row mt-4">
           <button class="btn btn-primary" data-action="push-toast" data-type="info">Primary</button>
           <button class="btn btn-secondary" data-action="push-toast" data-type="warning">Secondary</button>
           <button class="btn btn-ghost" data-action="push-toast" data-type="info">Ghost</button>
           <button class="btn btn-danger" data-action="push-toast" data-type="error">Danger</button>
           <ui-button variant="primary">&lt;ui-button&gt;</ui-button>
-          <ui-badge tone="accent">ACCENT</ui-badge>
-          <ui-badge tone="success">PASS AA</ui-badge>
-          <ui-badge tone="warning">SLA WARN</ui-badge>
-          <ui-badge tone="danger">BREACHED</ui-badge>
+          <ui-badge tone="accent">Accent</ui-badge>
+          <ui-badge tone="success">Pass AA</ui-badge>
+          <ui-badge tone="warning">SLA Warn</ui-badge>
+          <ui-badge tone="danger">Breached</ui-badge>
         </div>
       </div>
     </section>
 
     <!-- TAB 2: ENTERPRISE & DATA -->
     <section id="panel-enterprise" class="tab-panel" role="tabpanel" hidden>
-      <div class="eyebrow-tech">02 // ENTERPRISE OPERATIONS &amp; DATA VIZ</div>
+      <div class="eyebrow-soft">Enterprise Operations &amp; Data Visualization</div>
       <div class="kpi-grid hairline-grid mt-3" id="kpiGrid"></div>
 
       <div class="hairline-grid charts-grid mt-6">
         <div>
-          <div class="eyebrow-tech">CHART // AREA &amp; LINE (TOGGLE LEGEND)</div>
-          <h3 class="mt-2">Ticket Volume Trend</h3>
+          <div class="eyebrow-soft">Area &amp; Line Chart</div>
+          <h3 class="mt-1">Ticket Volume Trend</h3>
           <div id="areaChartDemo" class="mt-3"></div>
         </div>
         <div>
-          <div class="eyebrow-tech">CHART // BAR COMPARISON</div>
-          <h3 class="mt-2">SLA Resolution by Team</h3>
+          <div class="eyebrow-soft">Bar Comparison</div>
+          <h3 class="mt-1">SLA Resolution by Team</h3>
           <div id="barChartDemo" class="mt-3"></div>
         </div>
       </div>
 
       <div class="hairline-grid charts-grid mt-6">
         <div>
-          <div class="eyebrow-tech">GAUGE // 180° LOAD METER</div>
+          <div class="eyebrow-soft">Radial Progress &amp; Gauge</div>
           <div id="gaugeDemo" class="mt-3" style="display:flex;gap:16px;flex-wrap:wrap;align-items:center"></div>
         </div>
         <div>
-          <div class="eyebrow-tech">MATRIX // 7x12 ACTIVITY HEATMAP</div>
-          <h3 class="mt-2">Deployment Frequency</h3>
+          <div class="eyebrow-soft">Activity Heatmap</div>
+          <h3 class="mt-1">Deployment Frequency</h3>
           <div id="heatmapDemo" class="mt-3"></div>
         </div>
       </div>
 
-      <div class="hairline-section mt-6">
+      <div class="surface-card mt-6">
         <div class="toolbar">
           <div>
             <h2>ITSM Ticket Data Table</h2>
@@ -191,7 +184,7 @@
         </div>
 
         <div id="bulkBar" class="bulk-bar" hidden>
-          <span id="bulkCount" class="mono-text">เลือกแล้ว 0 รายการ</span>
+          <span id="bulkCount">เลือกแล้ว 0 รายการ</span>
           <div class="bulk-actions">
             <button class="btn btn-secondary" data-action="bulk-clear">ยกเลิก</button>
             <button class="btn btn-primary" data-action="bulk-export">Export CSV</button>
@@ -204,12 +197,12 @@
               <tr>
                 <th class="col-check"><input type="checkbox" id="selectAllRows" aria-label="เลือกทั้งหมด" /></th>
                 <th><button class="sort-btn" data-action="sort-tickets" data-key="id">ID ↕</button></th>
-                <th>SUBJECT</th>
-                <th>ASSIGNEE</th>
-                <th>STATUS</th>
+                <th>Subject</th>
+                <th>Assignee</th>
+                <th>Status</th>
                 <th>SLA</th>
-                <th class="num-cell"><button class="sort-btn" data-action="sort-tickets" data-key="latencyMs">LATENCY (MS) ↕</button></th>
-                <th>ACTION</th>
+                <th class="num-cell"><button class="sort-btn" data-action="sort-tickets" data-key="latencyMs">Latency (ms) ↕</button></th>
+                <th>Action</th>
               </tr>
             </thead>
             <tbody id="ticketTableBody"></tbody>
@@ -217,9 +210,9 @@
         </div>
       </div>
 
-      <div class="hairline-section mt-6">
-        <div class="eyebrow-tech">WORKFLOW // STATE RULES</div>
-        <h2>Kanban Transition Engine</h2>
+      <div class="section-block mt-6">
+        <div class="eyebrow-soft">Workflow Rules</div>
+        <h2 class="mt-1">Kanban Transition Engine</h2>
         <p class="muted">New → In Progress → Resolved → Closed (บังคับห้ามข้ามขั้นตอน)</p>
         <div id="kanbanBoard" class="hairline-grid kanban-grid mt-4"></div>
       </div>
@@ -227,34 +220,34 @@
 
     <!-- TAB 3: FORMS & OVERLAYS -->
     <section id="panel-forms" class="tab-panel" role="tabpanel" hidden>
-      <div class="eyebrow-tech">03 // RICH FORMS, OVERLAYS &amp; CONTENT DISPLAY</div>
+      <div class="eyebrow-soft">Rich Forms, Overlays &amp; Content Display</div>
       <div class="hairline-grid forms-grid mt-3">
         <div>
-          <div class="eyebrow-tech">COMBOBOX // MULTI-SELECT</div>
-          <h3 class="mt-2">Searchable Tag Selector</h3>
+          <div class="eyebrow-soft">Multi-Select Combobox</div>
+          <h3 class="mt-1">Searchable Tag Selector</h3>
           <div id="comboboxDemo" class="mt-3"></div>
         </div>
         <div>
-          <div class="eyebrow-tech">DATE RANGE // QUICK PRESETS</div>
-          <h3 class="mt-2">Report Period</h3>
+          <div class="eyebrow-soft">Date Range Picker</div>
+          <h3 class="mt-1">Report Period</h3>
           <div id="dateRangeDemo" class="mt-3"></div>
         </div>
         <div>
-          <div class="eyebrow-tech">OTP // 6-DIGIT PASTE</div>
-          <h3 class="mt-2">Verification Code</h3>
+          <div class="eyebrow-soft">One-Time Passcode</div>
+          <h3 class="mt-1">Verification Code</h3>
           <div id="otpDemo" class="mt-3"></div>
-          <div class="muted mt-2" style="font-size:0.78rem">รองรับวางรหัส 6 หลัก เช่น <code>482910</code></div>
+          <div class="muted mt-2" style="font-size:0.8rem">รองรับวางรหัส 6 หลัก เช่น <code class="mono-num">482910</code></div>
         </div>
         <div>
-          <div class="eyebrow-tech">SLIDER &amp; INLINE EDIT</div>
-          <h3 class="mt-2">Precision Controls</h3>
+          <div class="eyebrow-soft">Slider &amp; Inline Edit</div>
+          <h3 class="mt-1">Precision Controls</h3>
           <div class="slider-row mt-3">
-            <span class="eyebrow-tech">FOV</span>
+            <span class="muted" style="font-size:0.84rem;font-weight:500">FOV</span>
             <input id="fovSlider" type="range" min="60" max="120" value="90" aria-label="Field of view" />
             <strong id="fovValue" class="mono-num" style="min-width:42px;text-align:right">90°</strong>
           </div>
           <div class="mt-4">
-            <div class="eyebrow-tech">INLINE EDIT</div>
+            <div class="eyebrow-soft">Inline Edit</div>
             <div id="inlineEditDemo" class="mt-2"></div>
           </div>
         </div>
@@ -262,43 +255,43 @@
 
       <div class="hairline-grid forms-grid mt-6">
         <div>
-          <div class="eyebrow-tech">DROPZONE // VALIDATION</div>
-          <h3 class="mt-2">File Upload</h3>
+          <div class="eyebrow-soft">File Upload</div>
+          <h3 class="mt-1">Dropzone with Validation</h3>
           <div id="dropzoneDemo" class="mt-3"></div>
         </div>
         <div>
-          <div class="eyebrow-tech">OVERLAYS // DRAWER &amp; CONTEXT MENU</div>
-          <h3 class="mt-2">Interactive Surfaces</h3>
+          <div class="eyebrow-soft">Overlays</div>
+          <h3 class="mt-1">Drawer &amp; Context Menu</h3>
           <div style="display:flex;gap:8px;flex-wrap:wrap" class="mt-3">
             <button class="btn btn-primary" data-action="open-drawer" data-pos="right">Drawer Right</button>
             <button class="btn btn-secondary" data-action="open-drawer" data-pos="left">Drawer Left</button>
             <button class="btn btn-secondary" data-action="open-drawer" data-pos="bottom">Sheet Bottom</button>
           </div>
           <div id="contextTrigger" class="surface-subtle mt-4" style="padding:18px;border-style:dashed;cursor:context-menu">
-            <span class="eyebrow-tech">RIGHT-CLICK ZONE</span>
-            <p class="muted mt-2" style="font-size:0.84rem">คลิกขวาในกล่องนี้เพื่อเปิด Context Menu แบบ auto-flip</p>
+            <div class="eyebrow-soft">Right-Click Zone</div>
+            <p class="muted mt-1" style="font-size:0.84rem">คลิกขวาในกล่องนี้เพื่อเปิด Context Menu แบบ auto-flip</p>
           </div>
         </div>
       </div>
 
       <div class="hairline-grid charts-grid mt-6">
         <div>
-          <div class="eyebrow-tech">ACCORDION // COLLAPSIBLE</div>
+          <div class="eyebrow-soft">Accordion</div>
           <div id="accordionDemo" class="mt-3"></div>
         </div>
         <div>
-          <div class="eyebrow-tech">TREE VIEW // DIRECTORY</div>
+          <div class="eyebrow-soft">Directory Tree</div>
           <div id="treeDemo" class="mt-3"></div>
         </div>
         <div>
-          <div class="eyebrow-tech">TIMELINE // AUDIT LOG</div>
+          <div class="eyebrow-soft">Audit Timeline</div>
           <div id="timelineDemo" class="mt-3"></div>
         </div>
       </div>
 
       <div class="hairline-grid forms-grid mt-6">
         <div>
-          <div class="eyebrow-tech">SKELETON // SHIMMER LOADER</div>
+          <div class="eyebrow-soft">Skeleton Loader</div>
           <div style="display:flex;gap:12px;align-items:center;margin-top:12px">
             <div class="skeleton skel-avatar"></div>
             <div style="flex:1;display:flex;flex-direction:column;gap:8px">
@@ -308,28 +301,28 @@
           </div>
         </div>
         <div class="empty-state">
-          <span class="eyebrow-tech">EMPTY // PLACEHOLDER</span>
+          <div class="eyebrow-soft">Empty State</div>
           <strong>ไม่พบรายการที่ตรงเงื่อนไข</strong>
           <span class="muted" style="font-size:0.84rem">ลองล้างตัวกรองหรือสร้างรายการแรกใหม่</span>
-          <button class="btn btn-secondary mono-btn mt-2" data-action="push-toast" data-type="info">ล้างตัวกรอง</button>
+          <button class="btn btn-secondary mt-2" data-action="push-toast" data-type="info">ล้างตัวกรอง</button>
         </div>
       </div>
     </section>
 
     <!-- TAB 4: GAME & MEDIA -->
     <section id="panel-game" class="tab-panel" role="tabpanel" hidden>
-      <div class="eyebrow-tech">04 // GAME HUD, RADAR, DIALOGUE, SKILL TREE &amp; MEDIA</div>
+      <div class="eyebrow-soft">Game HUD, Radar, Dialogue, Skill Tree &amp; Media</div>
       <div class="game-layout mt-3">
         <div class="tactical-frame hud-stage">
           <div class="hud-header">
             <h2>Action RPG Telemetry</h2>
-            <span class="badge badge-accent">SMOOTHSTATBAR + SWEEP</span>
+            <span class="badge badge-accent">SmoothStatBar</span>
           </div>
 
           <div class="stat-bars mt-4">
             <div class="stat-row">
               <div class="stat-label">
-                <span>HP // DELAYED GHOST BAR</span>
+                <span>HP (Delayed Ghost Bar)</span>
                 <span id="hpValueText" class="mono-num">100 / 100</span>
               </div>
               <div class="bar-track bar-segmented" role="progressbar" aria-label="พลังชีวิต">
@@ -341,7 +334,7 @@
 
             <div class="stat-row mt-4">
               <div class="stat-label">
-                <span>MP // RESOURCE POOL</span>
+                <span>MP (Resource Pool)</span>
                 <span id="mpValueText" class="mono-num">80 / 100</span>
               </div>
               <div class="bar-track bar-segmented" role="progressbar" aria-label="มานา">
@@ -358,7 +351,7 @@
           </div>
 
           <div class="mt-6">
-            <div class="eyebrow-tech">HOTBAR // STATE MACHINE</div>
+            <div class="eyebrow-soft">Skill Hotbar</div>
             <div id="hotbarGrid" class="hotbar-grid mt-3"></div>
           </div>
         </div>
@@ -374,22 +367,22 @@
 
       <div class="hairline-grid charts-grid mt-6">
         <div>
-          <div class="eyebrow-tech">RADAR // CHARACTER STATS</div>
+          <div class="eyebrow-soft">Character Stats Radar</div>
           <div id="radarDemo" class="mt-3" style="display:flex;justify-content:center"></div>
         </div>
         <div>
-          <div class="eyebrow-tech">MINIMAP // TACTICAL SVG</div>
+          <div class="eyebrow-soft">Tactical SVG Minimap</div>
           <div id="minimapDemo" class="mt-3" style="display:flex;justify-content:center"></div>
         </div>
         <div>
-          <div class="eyebrow-tech">RADIAL // WHEEL MENU</div>
+          <div class="eyebrow-soft">Radial Wheel Menu</div>
           <div id="radialMenuDemo" class="mt-3"></div>
         </div>
       </div>
 
       <div class="game-layout mt-6">
         <div class="tactical-frame hud-stage">
-          <div class="eyebrow-tech mb-2">DIALOGUE // TYPEWRITER &amp; BRANCHING</div>
+          <div class="eyebrow-soft mb-2">Typewriter Dialogue &amp; Branching</div>
           <div id="dialogueDemo"></div>
         </div>
         <div class="tactical-frame hud-stage">
@@ -398,15 +391,15 @@
       </div>
 
       <div class="tactical-frame hud-stage mt-6">
-        <div class="eyebrow-tech mb-2">MEDIA // SVG WAVEFORM SCRUBBER</div>
+        <div class="eyebrow-soft mb-2">Audio Waveform Scrubber</div>
         <div id="mediaBarDemo"></div>
       </div>
     </section>
 
     <!-- TAB 5: TOKENS & ADAPTERS -->
     <section id="panel-tokens" class="tab-panel" role="tabpanel" hidden>
-      <div class="eyebrow-tech">05 // DESIGN TOKEN REGISTRY</div>
-      <div class="hairline-section mt-3">
+      <div class="eyebrow-soft">Design Token Registry</div>
+      <div class="section-block mt-2">
         <h2>Semantic Color Swatches</h2>
         <p class="muted">สลับธีมสีหรือโหมด Dark / Light ด้านบนเพื่อดูตัวแปรอัปเดตทันที</p>
         <div id="swatchGrid" class="hairline-grid swatch-grid mt-4"></div>
@@ -414,30 +407,30 @@
 
       <div class="hairline-grid adapters-grid mt-6">
         <div>
-          <div class="eyebrow-tech">GOVERNANCE // LAYERS</div>
-          <h3 class="mt-2">Z-Index Scale</h3>
+          <div class="eyebrow-soft">Governance</div>
+          <h3 class="mt-1">Z-Index Scale</h3>
           <ul class="z-list mt-3">
-            <li><code class="tabular-nums">00</code> Base Content / Game Canvas</li>
-            <li><code class="tabular-nums">10</code> In-Card Floating Badges</li>
-            <li><code class="tabular-nums">20</code> Sticky Table Header</li>
-            <li><code class="tabular-nums">30</code> Global Top Header / Sidebar</li>
-            <li><code class="tabular-nums">40</code> Dropdown / Context Menu</li>
-            <li><code class="tabular-nums">50</code> Modal / Drawer Backdrop</li>
-            <li><code class="tabular-nums">60</code> Nested Drawer inside Modal</li>
-            <li><code class="tabular-nums">70</code> Toast Notification Stack</li>
-            <li><code class="tabular-nums">80</code> Tooltip &amp; Drag Ghost</li>
+            <li><code class="mono-num">00</code> Base Content / Game Canvas</li>
+            <li><code class="mono-num">10</code> In-Card Floating Badges</li>
+            <li><code class="mono-num">20</code> Sticky Table Header</li>
+            <li><code class="mono-num">30</code> Global Top Header / Sidebar</li>
+            <li><code class="mono-num">40</code> Dropdown / Context Menu</li>
+            <li><code class="mono-num">50</code> Modal / Drawer Backdrop</li>
+            <li><code class="mono-num">60</code> Nested Drawer inside Modal</li>
+            <li><code class="mono-num">70</code> Toast Notification Stack</li>
+            <li><code class="mono-num">80</code> Tooltip &amp; Drag Ghost</li>
           </ul>
         </div>
 
         <div>
-          <div class="eyebrow-tech">PIPELINE // TARGETS</div>
-          <h3 class="mt-2">Multi-Target Token Build</h3>
-          <p class="muted mt-2">รัน <code>npm run build:tokens</code> เพื่อคอมไพล์จาก <code>tokens/master.tokens.json</code> ไปยัง:</p>
+          <div class="eyebrow-soft">Build Pipeline</div>
+          <h3 class="mt-1">Multi-Target Token Build</h3>
+          <p class="muted mt-2">รัน <code class="mono-num">npm run build:tokens</code> เพื่อคอมไพล์จาก <code class="mono-num">tokens/master.tokens.json</code> ไปยัง:</p>
           <ul class="target-list mt-3">
-            <li><strong>Web CSS</strong>: <code>dist/tokens/tokens.css</code></li>
-            <li><strong>Unity UI Toolkit</strong>: <code>dist/tokens/tokens.uss</code></li>
-            <li><strong>Godot 4 Engine</strong>: <code>dist/tokens/tokens.godot.json</code></li>
-            <li><strong>Tailwind CSS</strong>: <code>dist/tokens/tokens.tailwind.json</code></li>
+            <li><strong>Web CSS</strong>: <code class="mono-num">dist/tokens/tokens.css</code></li>
+            <li><strong>Unity UI Toolkit</strong>: <code class="mono-num">dist/tokens/tokens.uss</code></li>
+            <li><strong>Godot 4 Engine</strong>: <code class="mono-num">dist/tokens/tokens.godot.json</code></li>
+            <li><strong>Tailwind CSS</strong>: <code class="mono-num">dist/tokens/tokens.tailwind.json</code></li>
           </ul>
           <pre class="code-preview mt-4"><code>npm run verify
 # build:tokens + audit:contrast + node --test</code></pre>
@@ -448,11 +441,11 @@
 
   <!-- Mobile Bottom Navigation (< 768px) -->
   <nav class="bottom-nav" aria-label="Mobile navigation">
-    <button type="button" class="is-active" data-action="switch-tab" data-tab="overview">01 Web</button>
-    <button type="button" data-action="switch-tab" data-tab="enterprise">02 Data</button>
-    <button type="button" data-action="switch-tab" data-tab="forms">03 Form</button>
-    <button type="button" data-action="switch-tab" data-tab="game">04 Game</button>
-    <button type="button" data-action="switch-tab" data-tab="tokens">05 Tok</button>
+    <button type="button" class="is-active" data-action="switch-tab" data-tab="overview">Web</button>
+    <button type="button" data-action="switch-tab" data-tab="enterprise">Data</button>
+    <button type="button" data-action="switch-tab" data-tab="forms">Forms</button>
+    <button type="button" data-action="switch-tab" data-tab="game">Game</button>
+    <button type="button" data-action="switch-tab" data-tab="tokens">Tokens</button>
   </nav>
 
   <!-- Slide-over Drawer / Sheet -->
@@ -460,7 +453,7 @@
     <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
       <div class="modal-header">
         <div>
-          <div class="eyebrow-tech">INSPECTOR // DRAWER</div>
+          <div class="eyebrow-soft">Inspector</div>
           <h2 id="drawerTitle">Detail View</h2>
         </div>
         <button class="btn btn-ghost btn-icon" data-action="close-drawer" aria-label="ปิด Drawer">✕</button>
@@ -477,7 +470,7 @@
     <div class="modal-dialog surface-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
       <div class="modal-header">
         <div>
-          <div class="eyebrow-tech">DIALOG // A11Y</div>
+          <div class="eyebrow-soft">Accessible Dialog</div>
           <h2 id="modalTitle">Focus-Trapped Modal</h2>
         </div>
         <button class="btn btn-ghost btn-icon" data-action="close-modal" aria-label="ปิดหน้าต่าง">✕</button>
@@ -499,7 +492,7 @@
   <!-- Command Palette (Ctrl+K / Cmd+K) -->
   <div id="commandModal" class="modal-backdrop" hidden>
     <div class="modal-dialog surface-card command-dialog" role="dialog" aria-modal="true" aria-label="Command Palette">
-      <div class="eyebrow-tech mb-2">COMMAND // PALETTE</div>
+      <div class="eyebrow-soft mb-2">Command Palette</div>
       <input id="commandInput" class="search-input full-width" type="search" placeholder="พิมพ์คำสั่ง (ไทย/English) เช่น game, dark, toast, form..." aria-label="ค้นหาคำสั่ง" />
       <ul id="commandList" class="command-list mt-3" role="listbox"></ul>
     </div>

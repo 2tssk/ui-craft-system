@@ -1,0 +1,20 @@
+{
+  "name": "ocean",
+  "label": "Ocean Blue",
+  "light": {
+    "accent": "#0369a1",
+    "accent.hover": "#0284c7",
+    "accent.subtle": "#e0f2fe",
+    "accent.fg": "#ffffff",
+    "focus.ring": "rgba(3, 105, 161, 0.22)",
+    "dropzone.bg": "#f0f9ff"
+  },
+  "dark": {
+    "accent": "#38bdf8",
+    "accent.hover": "#7dd3fc",
+    "accent.subtle": "rgba(56, 189, 248, 0.14)",
+    "accent.fg": "#082f49",
+    "focus.ring": "rgba(56, 189, 248, 0.28)",
+    "dropzone.bg": "rgba(56, 189, 248, 0.08)"
+  }
+}

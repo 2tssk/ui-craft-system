@@ -1,11 +1,12 @@
 /* packages/core-css/utilities.css — Primitives, container queries, density & HUD utilities */
 
-/* Surfaces & Cards (Industrial sharp geometry) */
+/* Surfaces & Cards (Clean Soft Craft) */
 .surface-card {
   background-color: var(--surface-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
-  padding: var(--density-padding, var(--space-4));
+  padding: var(--density-padding, var(--space-5));
+  box-shadow: var(--shadow-card);
 }
 
 .surface-subtle {
@@ -14,39 +15,30 @@
   border-radius: var(--radius-md);
 }
 
-/* Hairline Grid (replaces nested rounded cards) */
+/* Soft Card Grid (replaces connected hairline grid) */
 .hairline-grid {
   display: grid;
-  background-color: var(--border-subtle);
-  gap: 1px;
-  border: 1px solid var(--border-subtle);
+  background-color: transparent;
+  gap: 18px;
+  border: none;
 }
 
 .hairline-grid > * {
   background-color: var(--surface-card);
-  padding: 20px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  box-shadow: var(--shadow-card);
 }
 
-/* Tactical Corner Frame for Game HUD */
+/* Soft Game HUD Card Frame */
 .tactical-frame {
   position: relative;
   border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
   background-color: var(--surface-card);
+  box-shadow: var(--shadow-card);
 }
-
-.tactical-frame::before,
-.tactical-frame::after {
-  content: '+';
-  position: absolute;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  line-height: 1;
-  color: var(--fg-muted);
-  pointer-events: none;
-}
-
-.tactical-frame::before { top: -6px; left: -4px; }
-.tactical-frame::after  { bottom: -6px; right: -4px; }
 
 /* Container Query Adaptive Card */
 .card-wrapper {
@@ -121,8 +113,7 @@
 .btn-primary {
   background-color: var(--accent);
   color: var(--accent-fg);
-  border-color: rgba(0, 0, 0, 0.25);
-  border-bottom-width: 2px;
+  border-color: transparent;
 }
 
 .btn-primary:hover:not(:disabled) {
@@ -130,14 +121,14 @@
 }
 
 .btn-secondary {
-  background-color: var(--surface-subtle);
+  background-color: var(--surface-card);
   color: var(--fg-primary);
   border-color: var(--border-subtle);
-  border-bottom-width: 2px;
-  border-bottom-color: var(--border-strong);
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.04);
 }
 
 .btn-secondary:hover:not(:disabled) {
+  background-color: var(--surface-subtle);
   border-color: var(--border-strong);
 }
 
@@ -154,8 +145,7 @@
 .btn-danger {
   background-color: var(--danger);
   color: #ffffff;
-  border-color: rgba(0, 0, 0, 0.25);
-  border-bottom-width: 2px;
+  border-color: transparent;
 }
 
 .btn-danger:hover:not(:disabled) {
@@ -174,19 +164,16 @@
   pointer-events: none;
 }
 
-/* Technical Label Badge (sharp 2px, monospace uppercase) */
+/* Soft Status / Category Badge */
 .badge {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 2px 8px;
-  border-radius: var(--radius-xs);
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  line-height: 1.4;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: var(--radius-full);
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.45;
   border: 1px solid var(--border-subtle);
   background-color: var(--surface-subtle);
   color: var(--fg-secondary);

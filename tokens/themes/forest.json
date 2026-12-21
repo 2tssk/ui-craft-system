@@ -1,0 +1,20 @@
+{
+  "name": "forest",
+  "label": "Sage Green",
+  "light": {
+    "accent": "#047857",
+    "accent.hover": "#059669",
+    "accent.subtle": "#ecfdf5",
+    "accent.fg": "#ffffff",
+    "focus.ring": "rgba(4, 120, 87, 0.22)",
+    "dropzone.bg": "#f0fdf4"
+  },
+  "dark": {
+    "accent": "#34d399",
+    "accent.hover": "#6ee7b7",
+    "accent.subtle": "rgba(52, 211, 153, 0.14)",
+    "accent.fg": "#022c22",
+    "focus.ring": "rgba(52, 211, 153, 0.28)",
+    "dropzone.bg": "rgba(52, 211, 153, 0.08)"
+  }
+}

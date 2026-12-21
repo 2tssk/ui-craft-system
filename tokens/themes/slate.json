@@ -1,0 +1,20 @@
+{
+  "name": "slate",
+  "label": "Soft Slate",
+  "light": {
+    "accent": "#334155",
+    "accent.hover": "#1e293b",
+    "accent.subtle": "#f1f5f9",
+    "accent.fg": "#ffffff",
+    "focus.ring": "rgba(51, 65, 85, 0.22)",
+    "dropzone.bg": "#f8fafc"
+  },
+  "dark": {
+    "accent": "#cbd5e1",
+    "accent.hover": "#e2e8f0",
+    "accent.subtle": "rgba(203, 213, 225, 0.14)",
+    "accent.fg": "#0f172a",
+    "focus.ring": "rgba(203, 213, 225, 0.25)",
+    "dropzone.bg": "rgba(203, 213, 225, 0.08)"
+  }
+}

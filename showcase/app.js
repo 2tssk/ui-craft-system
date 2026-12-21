@@ -70,10 +70,10 @@ const STATUS_LABELS = {
 
 const store = createStore({
   tab: 'overview',
-  mode: safeStorageGet('uicraft-mode', 'dark'),
-  theme: ['industrial', 'swiss', 'tactical', 'mono'].includes(safeStorageGet('uicraft-theme', ''))
-    ? safeStorageGet('uicraft-theme', 'industrial')
-    : 'industrial',
+  mode: safeStorageGet('uicraft-mode', 'light'),
+  theme: ['teal', 'slate', 'ocean', 'forest'].includes(safeStorageGet('uicraft-theme', ''))
+    ? safeStorageGet('uicraft-theme', 'teal')
+    : 'teal',
   density: safeStorageGet('uicraft-density', 'comfortable'),
   sound: false,
   viewport: 'desktop',
@@ -132,8 +132,8 @@ function applyAppearance(state) {
   html.dataset.density = state.density;
   document.getElementById('themeSelect').value = state.theme;
   document.getElementById('densitySelect').value = state.density;
-  document.getElementById('modeToggleBtn').textContent = state.mode === 'dark' ? 'LHT' : 'DRK';
-  document.getElementById('soundToggleBtn').textContent = state.sound ? 'SFX' : 'OFF';
+  document.getElementById('modeToggleBtn').textContent = state.mode === 'dark' ? 'Light' : 'Dark';
+  document.getElementById('soundToggleBtn').textContent = state.sound ? 'Sound' : 'Muted';
   UISound.enabled = state.sound;
 }
 
@@ -163,7 +163,7 @@ function renderPortfolio(state) {
     <div class="card-wrapper">
       <article class="adaptive-card">
         <div>
-          <div class="eyebrow-tech">0${idx + 1} // ${escapeHtml(p.category.toUpperCase())} · ${p.year}</div>
+          <div class="eyebrow-soft">${escapeHtml(p.category.charAt(0).toUpperCase() + p.category.slice(1))} · ${p.year}</div>
           <h3 class="mt-2">${escapeHtml(p.title)}</h3>
           <p class="muted mt-2">${escapeHtml(p.summary)}</p>
           <div class="metric-row mt-4">
@@ -176,7 +176,7 @@ function renderPortfolio(state) {
           </div>
         </div>
         <div>
-          <button class="text-link-btn" data-action="push-toast" data-type="info" data-msg="${escapeHtml(p.role)}">สเปกโครงการ →</button>
+          <button class="text-link-btn" data-action="push-toast" data-type="info" data-msg="${escapeHtml(p.role)}">ดูรายละเอียด →</button>
         </div>
       </article>
     </div>`
@@ -194,10 +194,10 @@ function renderEnterprise(state) {
   };
 
   document.getElementById('kpiGrid').innerHTML = `
-    <div class="kpi-cell"><span class="eyebrow-tech">TICKETS // TOTAL</span><div class="kpi-value">${counts.total}</div><div id="spkTotal"></div></div>
-    <div class="kpi-cell"><span class="eyebrow-tech">ACTIVE // OPEN</span><div class="kpi-value">${counts.open}</div><div id="spkOpen"></div></div>
-    <div class="kpi-cell"><span class="eyebrow-tech">SLA // BREACHED</span><div class="kpi-value" style="color:var(--danger)">${counts.breached}</div><div id="spkSla"></div></div>
-    <div class="kpi-cell"><span class="eyebrow-tech">LATENCY // AVG</span><div class="kpi-value">${counts.avgLatency.toLocaleString()} <span style="font-size:0.85rem;color:var(--fg-muted)">ms</span></div><div id="spkLat"></div></div>
+    <div class="kpi-cell"><span class="muted" style="font-size:0.82rem;font-weight:500">Total Tickets</span><div class="kpi-value">${counts.total}</div><div id="spkTotal"></div></div>
+    <div class="kpi-cell"><span class="muted" style="font-size:0.82rem;font-weight:500">Active Open</span><div class="kpi-value">${counts.open}</div><div id="spkOpen"></div></div>
+    <div class="kpi-cell"><span class="muted" style="font-size:0.82rem;font-weight:500">SLA Breached</span><div class="kpi-value" style="color:var(--danger)">${counts.breached}</div><div id="spkSla"></div></div>
+    <div class="kpi-cell"><span class="muted" style="font-size:0.82rem;font-weight:500">Average Latency</span><div class="kpi-value">${counts.avgLatency.toLocaleString()} <span style="font-size:0.85rem;color:var(--fg-muted)">ms</span></div><div id="spkLat"></div></div>
   `;
   createSparkline(document.getElementById('spkTotal'), { data: [12, 16, 15, 19, 22, 20, 24], color: 'var(--accent)' });
   createSparkline(document.getElementById('spkOpen'), { data: [9, 8, 10, 7, 6, 8, 5], color: 'var(--info)' });
@@ -458,9 +458,9 @@ function mountOneTimeCatalogWidgets() {
   );
   mountAccordion(document.getElementById('accordionDemo'), {
     items: [
-      { id: 'a1', title: '01 // Zero-Dependency Guarantee', content: 'ทุกโมดูลทำงานด้วย Vanilla ES Modules และ Inline SVG ไม่พึ่ง CDN หรือ Framework ภายนอก' },
-      { id: 'a2', title: '02 // Thai Typography Engineering', content: 'ตั้งค่า line-height 1.35+ และ padding-block เพื่อป้องกันสระบน/ล่างถูกตัดขาด' },
-      { id: 'a3', title: '03 // Cross-Platform Export', content: 'ไฟล์ tokens JSON เดียวส่งออกเป็น CSS, Unity USS, Godot 4 JSON และ Tailwind config' },
+      { id: 'a1', title: 'Zero-Dependency Guarantee', content: 'ทุกโมดูลทำงานด้วย Vanilla ES Modules และ Inline SVG ไม่พึ่ง CDN หรือ Framework ภายนอก' },
+      { id: 'a2', title: 'Thai Typography Engineering', content: 'ตั้งค่า line-height 1.35+ และ padding-block เพื่อป้องกันสระบน/ล่างถูกตัดขาด' },
+      { id: 'a3', title: 'Cross-Platform Export', content: 'ไฟล์ tokens JSON เดียวส่งออกเป็น CSS, Unity USS, Godot 4 JSON และ Tailwind config' },
     ],
   });
   mountTreeView(document.getElementById('treeDemo'), {
@@ -694,7 +694,7 @@ document.addEventListener('click', (e) => {
       if (!t) return;
       openDrawer(
         'right',
-        `${t.id} // Ticket Detail`,
+        `${t.id} — Ticket Detail`,
         `<p><strong>${escapeHtml(t.title)}</strong></p>
          <p class="mt-3">ผู้รับผิดชอบ: ${escapeHtml(t.assignee)}</p>
          <p>สถานะ: <span class="badge">${escapeHtml(STATUS_LABELS[t.status])}</span></p>

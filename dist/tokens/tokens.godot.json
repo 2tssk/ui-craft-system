@@ -2,30 +2,29 @@
   "version": "2.0.0",
   "primitive": {
     "color": {
-      "neutral": {
+      "gray": {
         "0": "#ffffff",
-        "50": "#f5f4f0",
-        "100": "#ecebe7",
-        "200": "#e2e0da",
-        "300": "#cfccc4",
-        "400": "#a3a29c",
-        "500": "#6e6d68",
-        "600": "#555450",
-        "700": "#3f3f3c",
-        "800": "#222222",
-        "850": "#181818",
-        "900": "#141414",
-        "950": "#111111",
-        "1000": "#0b0b0b"
+        "50": "#f6f7f9",
+        "100": "#f1f3f6",
+        "200": "#e5e8ee",
+        "300": "#d1d5db",
+        "400": "#9ca3af",
+        "500": "#6b7280",
+        "600": "#4b5563",
+        "700": "#374151",
+        "800": "#1e222b",
+        "850": "#161920",
+        "900": "#111827",
+        "950": "#0f1115"
       },
-      "signal": {
-        "orange": "#ff5500",
-        "orange-dark": "#c84100",
-        "orange-hover": "#ff6a1f",
-        "swiss-red": "#e63926",
-        "swiss-red-dark": "#c92d1c",
-        "lime": "#b4f000",
-        "lime-hover": "#c9ff24"
+      "teal": {
+        "50": "#f0f9f8",
+        "100": "#e6f4f2",
+        "400": "#2dd4bf",
+        "500": "#14b8a6",
+        "600": "#0d9488",
+        "700": "#0f766e",
+        "800": "#115e59"
       },
       "emerald": {
         "400": "#34d399",
@@ -39,9 +38,9 @@
       },
       "rose": {
         "400": "#fb7185",
-        "500": "#e63926",
-        "600": "#c92d1c",
-        "700": "#a62417"
+        "500": "#f43f5e",
+        "600": "#e11d48",
+        "700": "#be123c"
       },
       "sky": {
         "400": "#38bdf8",
@@ -67,13 +66,17 @@
     },
     "radius": {
       "none": "0px",
-      "xs": "2px",
-      "sm": "2px",
-      "md": "4px",
-      "lg": "4px",
-      "xl": "4px",
-      "2xl": "6px",
+      "xs": "4px",
+      "sm": "6px",
+      "md": "8px",
+      "lg": "12px",
+      "xl": "12px",
+      "2xl": "16px",
       "full": "9999px"
+    },
+    "shadow": {
+      "card-light": "0 1px 2px rgba(17, 24, 39, 0.04), 0 4px 12px rgba(17, 24, 39, 0.04)",
+      "card-dark": "0 1px 2px rgba(0, 0, 0, 0.25), 0 6px 16px rgba(0, 0, 0, 0.22)"
     },
     "duration": {
       "instant": "75ms",
@@ -100,64 +103,70 @@
       "tooltip": "80"
     },
     "font": {
-      "sans": "\"Space Grotesk\", \"IBM Plex Sans Thai\", \"Noto Sans Thai\", system-ui, -apple-system, sans-serif",
+      "sans": "\"Inter\", \"IBM Plex Sans Thai\", \"Noto Sans Thai\", system-ui, -apple-system, sans-serif",
       "mono": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace"
     }
   },
   "semantic": {
     "light": {
-      "surface.page": "#ecebe7",
-      "surface.card": "#f5f4f0",
-      "surface.subtle": "#e2e0da",
+      "surface.page": "#f6f7f9",
+      "surface.card": "#ffffff",
+      "surface.subtle": "#f1f3f6",
       "surface.elevated": "#ffffff",
-      "border.subtle": "#cfccc4",
-      "border.strong": "#141414",
-      "fg.primary": "#141414",
-      "fg.secondary": "#3f3f3c",
-      "fg.muted": "#555450",
-      "fg.inverse": "#f5f4f0",
-      "accent": "#c84100",
-      "accent.hover": "#a83600",
-      "accent.subtle": "#f5dfd4",
+      "border.subtle": "#e5e8ee",
+      "border.strong": "#d1d5db",
+      "fg.primary": "#111827",
+      "fg.secondary": "#4b5563",
+      "fg.muted": "#6b7280",
+      "fg.inverse": "#ffffff",
+      "accent": "#0f766e",
+      "accent.hover": "#0d9488",
+      "accent.subtle": "#e6f4f2",
       "accent.fg": "#ffffff",
+      "focus.ring": "rgba(15, 118, 110, 0.22)",
+      "dropzone.bg": "#f0f9f8",
+      "shadow.card": "0 1px 2px rgba(17, 24, 39, 0.04), 0 4px 12px rgba(17, 24, 39, 0.04)",
       "success": "#047857",
       "warning": "#b45309",
-      "danger": "#c92d1c",
-      "danger.hover": "#a62417",
+      "danger": "#e11d48",
+      "danger.hover": "#be123c",
       "info": "#0369a1"
     },
     "dark": {
-      "surface.page": "#111111",
-      "surface.card": "#181818",
-      "surface.subtle": "#222222",
-      "surface.elevated": "#1f1f1f",
-      "border.subtle": "#2c2c2c",
-      "border.strong": "#444444",
-      "fg.primary": "#f2f2ee",
-      "fg.secondary": "#b8b8b2",
-      "fg.muted": "#8e8e87",
-      "fg.inverse": "#0b0b0b",
-      "accent": "#ff5500",
-      "accent.hover": "#ff6a1f",
-      "accent.subtle": "#2e190d",
-      "accent.fg": "#0b0b0b",
+      "surface.page": "#0f1115",
+      "surface.card": "#161920",
+      "surface.subtle": "#1e222b",
+      "surface.elevated": "#232834",
+      "border.subtle": "#2a303c",
+      "border.strong": "#3a4252",
+      "fg.primary": "#f3f4f6",
+      "fg.secondary": "#cbd5e1",
+      "fg.muted": "#94a3b8",
+      "fg.inverse": "#111827",
+      "accent": "#14b8a6",
+      "accent.hover": "#2dd4bf",
+      "accent.subtle": "rgba(20, 184, 166, 0.14)",
+      "accent.fg": "#042f2e",
+      "focus.ring": "rgba(20, 184, 166, 0.28)",
+      "dropzone.bg": "rgba(20, 184, 166, 0.08)",
+      "shadow.card": "0 1px 2px rgba(0, 0, 0, 0.25), 0 6px 16px rgba(0, 0, 0, 0.22)",
       "success": "#34d399",
       "warning": "#fbbf24",
-      "danger": "#e63926",
-      "danger.hover": "#ff5c4a",
+      "danger": "#f43f5e",
+      "danger.hover": "#fb7185",
       "info": "#38bdf8"
     },
     "game": {
       "hp.high": "#10b981",
       "hp.mid": "#f59e0b",
-      "hp.low": "#e63926",
+      "hp.low": "#f43f5e",
       "mp.fill": "#0ea5e9",
       "stamina.fill": "#fbbf24",
-      "rarity.common": "#8e8e87",
-      "rarity.uncommon": "#34d399",
-      "rarity.rare": "#38bdf8",
+      "rarity.common": "#6b7280",
+      "rarity.uncommon": "#10b981",
+      "rarity.rare": "#0ea5e9",
       "rarity.epic": "#9333ea",
-      "rarity.legend": "#ff5500"
+      "rarity.legend": "#f59e0b"
     }
   },
   "density": {
@@ -167,84 +176,100 @@
       "fontSize": "15px"
     },
     "comfortable": {
-      "padding": "16px",
-      "rowHeight": "42px",
+      "padding": "20px",
+      "rowHeight": "44px",
       "fontSize": "14px"
     },
     "compact": {
-      "padding": "10px",
-      "rowHeight": "34px",
+      "padding": "12px",
+      "rowHeight": "36px",
       "fontSize": "13px"
     },
     "hud-dense": {
-      "padding": "8px",
-      "rowHeight": "30px",
+      "padding": "10px",
+      "rowHeight": "32px",
       "fontSize": "12px"
     }
   },
   "themes": [
     {
-      "name": "industrial",
-      "label": "Industrial Orange",
+      "name": "forest",
+      "label": "Sage Green",
       "light": {
-        "accent": "#c84100",
-        "accent.hover": "#a83600",
-        "accent.subtle": "#f5dfd4",
-        "accent.fg": "#ffffff"
+        "accent": "#047857",
+        "accent.hover": "#059669",
+        "accent.subtle": "#ecfdf5",
+        "accent.fg": "#ffffff",
+        "focus.ring": "rgba(4, 120, 87, 0.22)",
+        "dropzone.bg": "#f0fdf4"
       },
       "dark": {
-        "accent": "#ff5500",
-        "accent.hover": "#ff6a1f",
-        "accent.subtle": "#2e190d",
-        "accent.fg": "#0b0b0b"
+        "accent": "#34d399",
+        "accent.hover": "#6ee7b7",
+        "accent.subtle": "rgba(52, 211, 153, 0.14)",
+        "accent.fg": "#022c22",
+        "focus.ring": "rgba(52, 211, 153, 0.28)",
+        "dropzone.bg": "rgba(52, 211, 153, 0.08)"
       }
     },
     {
-      "name": "mono",
-      "label": "Monochrome",
+      "name": "ocean",
+      "label": "Ocean Blue",
       "light": {
-        "accent": "#141414",
-        "accent.hover": "#2c2c2c",
-        "accent.subtle": "#e2e0da",
-        "accent.fg": "#ffffff"
+        "accent": "#0369a1",
+        "accent.hover": "#0284c7",
+        "accent.subtle": "#e0f2fe",
+        "accent.fg": "#ffffff",
+        "focus.ring": "rgba(3, 105, 161, 0.22)",
+        "dropzone.bg": "#f0f9ff"
       },
       "dark": {
-        "accent": "#f2f2ee",
-        "accent.hover": "#d4d4ce",
-        "accent.subtle": "#222222",
-        "accent.fg": "#0b0b0b"
+        "accent": "#38bdf8",
+        "accent.hover": "#7dd3fc",
+        "accent.subtle": "rgba(56, 189, 248, 0.14)",
+        "accent.fg": "#082f49",
+        "focus.ring": "rgba(56, 189, 248, 0.28)",
+        "dropzone.bg": "rgba(56, 189, 248, 0.08)"
       }
     },
     {
-      "name": "swiss",
-      "label": "Swiss Red",
+      "name": "slate",
+      "label": "Soft Slate",
       "light": {
-        "accent": "#c92d1c",
-        "accent.hover": "#a62417",
-        "accent.subtle": "#f9dedb",
-        "accent.fg": "#ffffff"
+        "accent": "#334155",
+        "accent.hover": "#1e293b",
+        "accent.subtle": "#f1f5f9",
+        "accent.fg": "#ffffff",
+        "focus.ring": "rgba(51, 65, 85, 0.22)",
+        "dropzone.bg": "#f8fafc"
       },
       "dark": {
-        "accent": "#ff4530",
-        "accent.hover": "#ff5c4a",
-        "accent.subtle": "#33120e",
-        "accent.fg": "#0a0a0a"
+        "accent": "#cbd5e1",
+        "accent.hover": "#e2e8f0",
+        "accent.subtle": "rgba(203, 213, 225, 0.14)",
+        "accent.fg": "#0f172a",
+        "focus.ring": "rgba(203, 213, 225, 0.25)",
+        "dropzone.bg": "rgba(203, 213, 225, 0.08)"
       }
     },
     {
-      "name": "tactical",
-      "label": "Acid Lime",
+      "name": "teal",
+      "label": "Deep Teal",
       "light": {
-        "accent": "#4d6b00",
-        "accent.hover": "#3d5500",
-        "accent.subtle": "#e7f2cc",
-        "accent.fg": "#ffffff"
+        "accent": "#0f766e",
+        "accent.hover": "#0d9488",
+        "accent.subtle": "#e6f4f2",
+        "accent.fg": "#ffffff",
+        "focus.ring": "rgba(15, 118, 110, 0.22)",
+        "dropzone.bg": "#f0f9f8"
       },
       "dark": {
-        "accent": "#b4f000",
-        "accent.hover": "#c9ff24",
-        "accent.subtle": "#1f2908",
-        "accent.fg": "#08090a"
+        "accent": "#14b8a6",
+        "accent.hover": "#2dd4bf",
+        "accent.subtle": "rgba(20, 184, 166, 0.14)",
+        "accent.fg": "#042f2e",
+        "focus.ring": "rgba(20, 184, 166, 0.28)",
+        "dropzone.bg": "rgba(20, 184, 166, 0.08)"
       }
     }
   ]
