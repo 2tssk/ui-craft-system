@@ -93,8 +93,13 @@
       </div>
 
       <div class="section-block mt-6">
-        <div class="eyebrow-soft">Navigation &amp; App Shell</div>
-        <h2 class="mt-1">Collapsible Sidebar &amp; Navigation</h2>
+        <div class="card-head-row">
+          <div>
+            <div class="eyebrow-soft">Navigation &amp; App Shell</div>
+            <h2 class="mt-1">Collapsible Sidebar &amp; Navigation</h2>
+          </div>
+          <button type="button" class="code-btn" data-action="inspect-code" data-code-id="app-shell">&lt;&gt; Code</button>
+        </div>
         <div class="app-shell-demo mt-4">
           <div id="sidebarDemo"></div>
           <div class="app-shell-main">
@@ -125,8 +130,13 @@
       </div>
 
       <div class="surface-card mt-6">
-        <div class="eyebrow-soft">Primitives</div>
-        <h3 class="mt-1">Button Matrix &amp; Custom Elements</h3>
+        <div class="card-head-row">
+          <div>
+            <div class="eyebrow-soft">Primitives</div>
+            <h3 class="mt-1">Button Matrix &amp; Custom Elements</h3>
+          </div>
+          <button type="button" class="code-btn" data-action="inspect-code" data-code-id="primitives">&lt;&gt; Code</button>
+        </div>
         <div class="primitive-row mt-4">
           <button class="btn btn-primary" data-action="push-toast" data-type="info">Primary</button>
           <button class="btn btn-secondary" data-action="push-toast" data-type="warning">Secondary</button>
@@ -148,25 +158,43 @@
 
       <div class="hairline-grid charts-grid mt-6">
         <div>
-          <div class="eyebrow-soft">Area &amp; Line Chart</div>
-          <h3 class="mt-1">Ticket Volume Trend</h3>
+          <div class="card-head-row">
+            <div>
+              <div class="eyebrow-soft">Area &amp; Line Chart</div>
+              <h3 class="mt-1">Ticket Volume Trend</h3>
+            </div>
+            <button type="button" class="code-btn" data-action="inspect-code" data-code-id="area-chart">&lt;&gt; Code</button>
+          </div>
           <div id="areaChartDemo" class="mt-3"></div>
         </div>
         <div>
-          <div class="eyebrow-soft">Bar Comparison</div>
-          <h3 class="mt-1">SLA Resolution by Team</h3>
+          <div class="card-head-row">
+            <div>
+              <div class="eyebrow-soft">Bar Comparison</div>
+              <h3 class="mt-1">SLA Resolution by Team</h3>
+            </div>
+            <button type="button" class="code-btn" data-action="inspect-code" data-code-id="bar-chart">&lt;&gt; Code</button>
+          </div>
           <div id="barChartDemo" class="mt-3"></div>
         </div>
       </div>
 
       <div class="hairline-grid charts-grid mt-6">
         <div>
-          <div class="eyebrow-soft">Radial Progress &amp; Gauge</div>
+          <div class="card-head-row">
+            <div class="eyebrow-soft">Radial Progress &amp; Gauge</div>
+            <button type="button" class="code-btn" data-action="inspect-code" data-code-id="radial-gauge">&lt;&gt; Code</button>
+          </div>
           <div id="gaugeDemo" class="mt-3" style="display:flex;gap:16px;flex-wrap:wrap;align-items:center"></div>
         </div>
         <div>
-          <div class="eyebrow-soft">Activity Heatmap</div>
-          <h3 class="mt-1">Deployment Frequency</h3>
+          <div class="card-head-row">
+            <div>
+              <div class="eyebrow-soft">Activity Heatmap</div>
+              <h3 class="mt-1">Deployment Frequency</h3>
+            </div>
+            <button type="button" class="code-btn" data-action="inspect-code" data-code-id="heatmap">&lt;&gt; Code</button>
+          </div>
           <div id="heatmapDemo" class="mt-3"></div>
         </div>
       </div>
@@ -178,6 +206,7 @@
             <p class="muted">คลิกปุ่ม "ดู" ด้านขวาของแถวเพื่อเปิด Slide-over Drawer Inspector</p>
           </div>
           <div class="toolbar-actions">
+            <button type="button" class="code-btn" data-action="inspect-code" data-code-id="data-table">&lt;&gt; Code</button>
             <input id="ticketSearch" class="search-input" type="search" placeholder="ค้นหารหัส, หัวข้อ หรือผู้รับผิดชอบ..." aria-label="ค้นหา Ticket" />
             <select id="statusFilter" class="control-select" aria-label="กรองตามสถานะ">
               <option value="all">ทุกสถานะ</option>
@@ -229,8 +258,13 @@
       <div class="eyebrow-soft">Rich Forms, Overlays &amp; Content Display</div>
       <div class="hairline-grid forms-grid mt-3">
         <div>
-          <div class="eyebrow-soft">Multi-Select Combobox</div>
-          <h3 class="mt-1">Searchable Tag Selector</h3>
+          <div class="card-head-row">
+            <div>
+              <div class="eyebrow-soft">Multi-Select Combobox</div>
+              <h3 class="mt-1">Searchable Tag Selector</h3>
+            </div>
+            <button type="button" class="code-btn" data-action="inspect-code" data-code-id="combobox">&lt;&gt; Code</button>
+          </div>
           <div id="comboboxDemo" class="mt-3"></div>
         </div>
         <div>
@@ -239,8 +273,13 @@
           <div id="dateRangeDemo" class="mt-3"></div>
         </div>
         <div>
-          <div class="eyebrow-soft">One-Time Passcode</div>
-          <h3 class="mt-1">Verification Code</h3>
+          <div class="card-head-row">
+            <div>
+              <div class="eyebrow-soft">One-Time Passcode</div>
+              <h3 class="mt-1">Verification Code</h3>
+            </div>
+            <button type="button" class="code-btn" data-action="inspect-code" data-code-id="otp-input">&lt;&gt; Code</button>
+          </div>
           <div id="otpDemo" class="mt-3"></div>
           <div class="muted mt-2" style="font-size:0.8rem">รองรับวางรหัส 6 หลัก เช่น <code class="mono-num">482910</code></div>
         </div>
@@ -261,8 +300,13 @@
 
       <div class="hairline-grid forms-grid mt-6">
         <div>
-          <div class="eyebrow-soft">File Upload</div>
-          <h3 class="mt-1">Dropzone with Validation</h3>
+          <div class="card-head-row">
+            <div>
+              <div class="eyebrow-soft">File Upload</div>
+              <h3 class="mt-1">Dropzone with Validation</h3>
+            </div>
+            <button type="button" class="code-btn" data-action="inspect-code" data-code-id="dropzone">&lt;&gt; Code</button>
+          </div>
           <div id="dropzoneDemo" class="mt-3"></div>
         </div>
         <div>
@@ -322,7 +366,10 @@
         <div class="tactical-frame hud-stage">
           <div class="hud-header">
             <h2>Action RPG Telemetry</h2>
-            <span class="badge badge-accent">SmoothStatBar</span>
+            <div style="display:flex;gap:8px;align-items:center">
+              <span class="badge badge-accent">SmoothStatBar</span>
+              <button type="button" class="code-btn" data-action="inspect-code" data-code-id="game-hud">&lt;&gt; Code</button>
+            </div>
           </div>
 
           <div class="stat-bars mt-4">
@@ -388,16 +435,26 @@
 
       <div class="game-layout mt-6">
         <div class="tactical-frame hud-stage">
-          <div class="eyebrow-soft mb-2">Typewriter Dialogue &amp; Branching</div>
+          <div class="card-head-row mb-2">
+            <div class="eyebrow-soft">Typewriter Dialogue &amp; Branching</div>
+            <button type="button" class="code-btn" data-action="inspect-code" data-code-id="dialogue">&lt;&gt; Code</button>
+          </div>
           <div id="dialogueDemo"></div>
         </div>
         <div class="tactical-frame hud-stage">
+          <div class="card-head-row mb-2">
+            <div class="eyebrow-soft">Interactive Skill Tree</div>
+            <button type="button" class="code-btn" data-action="inspect-code" data-code-id="skill-tree">&lt;&gt; Code</button>
+          </div>
           <div id="skillTreeDemo"></div>
         </div>
       </div>
 
       <div class="tactical-frame hud-stage mt-6">
-        <div class="eyebrow-soft mb-2">Audio Waveform Scrubber</div>
+        <div class="card-head-row mb-2">
+          <div class="eyebrow-soft">Audio Waveform Scrubber</div>
+          <button type="button" class="code-btn" data-action="inspect-code" data-code-id="media-bar">&lt;&gt; Code</button>
+        </div>
         <div id="mediaBarDemo"></div>
       </div>
     </section>
@@ -406,8 +463,16 @@
     <section id="panel-tokens" class="tab-panel" role="tabpanel" hidden>
       <div class="eyebrow-soft">Design Token Registry</div>
       <div class="section-block mt-2">
-        <h2>Semantic Color Swatches</h2>
-        <p class="muted">สลับธีมสีหรือโหมด Dark / Light ด้านบนเพื่อดูตัวแปรอัปเดตทันที</p>
+        <div class="card-head-row" style="flex-wrap:wrap;gap:12px">
+          <div>
+            <h2>Semantic Color Swatches</h2>
+            <p class="muted">สลับธีมสีหรือโหมด Dark / Light ด้านบนเพื่อดูตัวแปรอัปเดตทันที</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button type="button" class="code-btn" data-action="inspect-code" data-code-id="tokens">&lt;&gt; Code</button>
+            <button type="button" class="btn btn-primary" data-action="copy-active-tokens">Copy Active CSS Tokens</button>
+          </div>
+        </div>
         <div id="swatchGrid" class="hairline-grid swatch-grid mt-4"></div>
       </div>
 

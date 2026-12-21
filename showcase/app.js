@@ -58,6 +58,12 @@ import {
   EQUIPPED_WEAPON,
   INVENTORY_ITEMS,
 } from '../templates/game/sample-game-data.js';
+import {
+  CODE_CATALOG,
+  getGithubUrl,
+  buildAiPrompt,
+  buildActiveCssTokens,
+} from './code-catalog.js';
 
 registerUICraftComponents();
 
@@ -568,6 +574,90 @@ function renderCommandList(query = '') {
     .join('');
 }
 
+function copyText(text, label = 'คัดลอกโค้ดแล้ว') {
+  const done = () => {
+    UISound.play('success');
+    toastQueue.push({ title: label, message: 'พร้อมวางใช้งานได้ทันที', type: 'success' });
+  };
+  if (navigator.clipboard?.writeText) {
+    navigator.clipboard
+      .writeText(text)
+      .then(done)
+      .catch(() => fallbackCopy(text, done));
+  } else {
+    fallbackCopy(text, done);
+  }
+}
+
+function fallbackCopy(text, onDone) {
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    onDone();
+  } catch {
+    toastQueue.push({ title: 'คัดลอกไม่สำเร็จ', message: 'กรุณาเลือกข้อความและกด Ctrl+C', type: 'error' });
+  }
+}
+
+let activeCodeId = null;
+let activeInspectorTab = 'snippet';
+
+function renderCodeInspector() {
+  const entry = CODE_CATALOG[activeCodeId];
+  if (!entry) return;
+  const state = store.getState();
+
+  const contentMap = {
+    snippet: { text: entry.snippet, btnLabel: 'Copy Snippet' },
+    imports: { text: entry.imports, btnLabel: 'Copy Import Path' },
+    prompt: { text: buildAiPrompt(entry, state), btnLabel: 'Copy AI Prompt' },
+  };
+  const current = contentMap[activeInspectorTab] || contentMap.snippet;
+
+  const linksHtml =
+    activeInspectorTab === 'imports'
+      ? `<div class="mt-3"><div class="eyebrow-soft">GitHub Source Files</div><ul class="inspector-links">${entry.files
+          .map(
+            (f) =>
+              `<li><a href="${escapeHtml(getGithubUrl(f))}" target="_blank" rel="noopener noreferrer">${escapeHtml(f)} ↗</a></li>`
+          )
+          .join('')}</ul></div>`
+      : '';
+
+  const bodyHtml = `
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="inspector-tabs" role="tablist" aria-label="Code Inspector tabs">
+        <button type="button" role="tab" aria-selected="${activeInspectorTab === 'snippet'}" class="inspector-tab ${activeInspectorTab === 'snippet' ? 'is-active' : ''}" data-action="inspector-tab" data-itab="snippet">Snippet</button>
+        <button type="button" role="tab" aria-selected="${activeInspectorTab === 'imports'}" class="inspector-tab ${activeInspectorTab === 'imports' ? 'is-active' : ''}" data-action="inspector-tab" data-itab="imports">Import Path</button>
+        <button type="button" role="tab" aria-selected="${activeInspectorTab === 'prompt'}" class="inspector-tab ${activeInspectorTab === 'prompt' ? 'is-active' : ''}" data-action="inspector-tab" data-itab="prompt">AI Prompt</button>
+      </div>
+      <div style="display:flex;justify-content:flex-end">
+        <button type="button" class="btn btn-primary" data-action="copy-inspector">${current.btnLabel}</button>
+      </div>
+      <pre class="inspector-code"><code>${escapeHtml(current.text)}</code></pre>
+      ${linksHtml}
+    </div>
+  `;
+
+  document.getElementById('drawerTitle').textContent = entry.title;
+  document.getElementById('drawerBody').innerHTML = bodyHtml;
+}
+
+function openCodeInspector(codeId) {
+  if (!CODE_CATALOG[codeId]) return;
+  activeCodeId = codeId;
+  activeInspectorTab = 'snippet';
+  openDrawer('right', CODE_CATALOG[codeId].title, '');
+  renderCodeInspector();
+}
+
 function openDrawer(pos = 'right', title = 'Inspector Drawer', bodyHtml = '') {
   lastFocusedEl = document.activeElement;
   const el = document.getElementById('uiDrawer');
@@ -677,10 +767,34 @@ document.addEventListener('click', (e) => {
     return;
   }
 
-  const { action, id, tab, size, type, key, to, msg, pos } = target.dataset;
+  const { action, id, tab, size, type, key, to, msg, pos, codeId, itab } = target.dataset;
   const state = store.getState();
 
   const handlers = {
+    'inspect-code': () => openCodeInspector(codeId),
+    'inspector-tab': () => {
+      activeInspectorTab = itab;
+      renderCodeInspector();
+    },
+    'copy-inspector': () => {
+      const entry = CODE_CATALOG[activeCodeId];
+      if (!entry) return;
+      const text =
+        activeInspectorTab === 'imports'
+          ? entry.imports
+          : activeInspectorTab === 'prompt'
+            ? buildAiPrompt(entry, state)
+            : entry.snippet;
+      const labels = {
+        snippet: 'คัดลอก Snippet แล้ว',
+        imports: 'คัดลอก Import Path แล้ว',
+        prompt: 'คัดลอก AI Prompt แล้ว',
+      };
+      copyText(text, labels[activeInspectorTab] || 'คัดลอกแล้ว');
+    },
+    'copy-active-tokens': () => {
+      copyText(buildActiveCssTokens(state), 'คัดลอก Active CSS Tokens แล้ว');
+    },
     'switch-tab': () => { UISound.play('click'); store.setState({ tab }); },
     'toggle-mode': () => { UISound.play('click'); toggleMode(); },
     'toggle-sound': () => {
