@@ -209,8 +209,8 @@
   flex-wrap: wrap;
   padding-top: var(--space-3);
   border-top: 1px solid var(--border-subtle);
-  font-family: var(--font-mono);
-  font-size: 12px;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
 }
 
 .pagination-pages {
@@ -480,15 +480,19 @@
 
 .otp-row {
   display: flex;
-  gap: 8px;
+  gap: 6px;
+  width: 100%;
+  max-width: 100%;
 }
 
 .otp-digit {
-  width: 42px;
-  height: 48px;
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 44px;
+  height: 46px;
   text-align: center;
   font-family: var(--font-mono);
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   font-weight: 600;
   border: 1px solid var(--border-subtle);
   background-color: var(--surface-card);

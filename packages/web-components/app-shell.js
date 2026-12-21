@@ -157,7 +157,7 @@ export function mountPagination(
       <div class="pagination-bar">
         <span>แสดง <strong class="tabular-nums">${start}–${end}</strong> จาก <strong class="tabular-nums">${total}</strong> รายการ</span>
         <div class="pagination-pages">
-          <select class="control-select" data-pg-size aria-label="จำนวนต่อหน้า">
+          <select class="control-select" style="font-family:var(--font-sans)" data-pg-size aria-label="จำนวนต่อหน้า">
             ${[10, 20, 50].map((n) => `<option value="${n}" ${n === size ? 'selected' : ''}>${n}/หน้า</option>`).join('')}
           </select>
           <button type="button" class="page-btn" data-pg="${currentPage - 1}" ${currentPage <= 1 ? 'disabled' : ''} aria-label="หน้าก่อนหน้า">‹</button>

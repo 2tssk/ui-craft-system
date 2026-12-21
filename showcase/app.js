@@ -393,7 +393,7 @@ function mountOneTimeCatalogWidgets() {
     labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
     series: [
       { name: 'Created', values: [18, 24, 21, 32, 28, 16, 22], color: 'var(--accent)' },
-      { name: 'Resolved', values: [15, 22, 19, 27, 25, 18, 20], color: 'var(--success)' },
+      { name: 'Resolved', values: [15, 22, 19, 27, 25, 18, 20], color: '#3b82f6' },
     ],
   });
   createBarAreaChart(document.getElementById('barChartDemo'), {

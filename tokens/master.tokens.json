@@ -85,7 +85,7 @@
     },
     "font": {
       "sans": "\"Inter\", \"IBM Plex Sans Thai\", \"Noto Sans Thai\", system-ui, -apple-system, sans-serif",
-      "mono": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace"
+      "mono": "\"JetBrains Mono\", \"IBM Plex Sans Thai\", \"Noto Sans Thai\", ui-monospace, SFMono-Regular, Menlo, monospace"
     }
   },
   "fonts": {

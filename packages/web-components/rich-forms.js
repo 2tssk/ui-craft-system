@@ -127,10 +127,10 @@ export function mountDateRangePicker(container) {
           <input type="date" class="control-select" data-dr-end value="${range.end}" aria-label="ถึงวันที่" />
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap">
-          <button type="button" class="btn btn-secondary mono-btn" data-dr-preset="today">วันนี้</button>
-          <button type="button" class="btn btn-secondary mono-btn" data-dr-preset="7d">7 วัน</button>
-          <button type="button" class="btn btn-secondary mono-btn" data-dr-preset="30d">30 วัน</button>
-          <button type="button" class="btn btn-secondary mono-btn" data-dr-preset="quarter">ไตรมาสนี้</button>
+          <button type="button" class="btn btn-secondary" style="font-family:var(--font-sans);min-height:30px;padding:0 10px;font-size:0.78rem" data-dr-preset="today">วันนี้</button>
+          <button type="button" class="btn btn-secondary" style="font-family:var(--font-sans);min-height:30px;padding:0 10px;font-size:0.78rem" data-dr-preset="7d">7 วัน</button>
+          <button type="button" class="btn btn-secondary" style="font-family:var(--font-sans);min-height:30px;padding:0 10px;font-size:0.78rem" data-dr-preset="30d">30 วัน</button>
+          <button type="button" class="btn btn-secondary" style="font-family:var(--font-sans);min-height:30px;padding:0 10px;font-size:0.78rem" data-dr-preset="quarter">ไตรมาสนี้</button>
         </div>
         ${error ? `<span style="color:var(--danger);font-size:0.8rem">${escapeHtml(error)}</span>` : ''}
       </div>

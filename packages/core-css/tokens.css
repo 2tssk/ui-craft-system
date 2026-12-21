@@ -35,7 +35,7 @@
   --z-toast: 70;
   --z-tooltip: 80;
   --font-sans: "Inter", "IBM Plex Sans Thai", "Noto Sans Thai", system-ui, -apple-system, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-mono: "JetBrains Mono", "IBM Plex Sans Thai", "Noto Sans Thai", ui-monospace, SFMono-Regular, Menlo, monospace;
   --ease-standard: cubic-bezier(0.2, 0, 0, 1);
   --ease-enter: cubic-bezier(0, 0, 0.2, 1);
   --ease-exit: cubic-bezier(0.4, 0, 1, 1);
