@@ -1,0 +1,257 @@
+{
+  "version": "2.0.0",
+  "primitive": {
+    "color": {
+      "slate": {
+        "50": "#f8fafc",
+        "100": "#f1f5f9",
+        "200": "#e2e8f0",
+        "300": "#cbd5e1",
+        "400": "#94a3b8",
+        "500": "#64748b",
+        "600": "#475569",
+        "700": "#334155",
+        "800": "#1e293b",
+        "900": "#0f172a",
+        "950": "#090d16"
+      },
+      "indigo": {
+        "400": "#818cf8",
+        "500": "#6366f1",
+        "600": "#4f46e5",
+        "700": "#4338ca"
+      },
+      "emerald": {
+        "400": "#34d399",
+        "500": "#10b981",
+        "600": "#059669",
+        "700": "#047857"
+      },
+      "amber": {
+        "400": "#fbbf24",
+        "500": "#f59e0b",
+        "600": "#d97706",
+        "700": "#b45309"
+      },
+      "rose": {
+        "400": "#fb7185",
+        "500": "#f43f5e",
+        "600": "#e11d48",
+        "700": "#be123c"
+      },
+      "sky": {
+        "400": "#38bdf8",
+        "500": "#0ea5e9",
+        "600": "#0284c7",
+        "700": "#0369a1"
+      },
+      "purple": {
+        "400": "#c084fc",
+        "500": "#a855f7",
+        "600": "#9333ea",
+        "700": "#7e22ce"
+      },
+      "cyan": {
+        "400": "#22d3ee",
+        "500": "#06b6d4",
+        "600": "#0891b2",
+        "700": "#0e7490"
+      }
+    },
+    "space": {
+      "0": "0px",
+      "1": "4px",
+      "2": "8px",
+      "3": "12px",
+      "4": "16px",
+      "5": "20px",
+      "6": "24px",
+      "8": "32px",
+      "10": "40px",
+      "12": "48px",
+      "16": "64px"
+    },
+    "radius": {
+      "none": "0px",
+      "xs": "4px",
+      "sm": "6px",
+      "md": "8px",
+      "lg": "12px",
+      "xl": "16px",
+      "2xl": "20px",
+      "full": "9999px"
+    },
+    "duration": {
+      "instant": "75ms",
+      "fast": "120ms",
+      "base": "200ms",
+      "slow": "320ms",
+      "dramatic": "500ms"
+    },
+    "easing": {
+      "standard": "cubic-bezier(0.2, 0, 0, 1)",
+      "enter": "cubic-bezier(0, 0, 0.2, 1)",
+      "exit": "cubic-bezier(0.4, 0, 1, 1)",
+      "spring": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+    },
+    "z": {
+      "base": "0",
+      "badge": "10",
+      "sticky": "20",
+      "header": "30",
+      "dropdown": "40",
+      "modal": "50",
+      "drawer": "60",
+      "toast": "70",
+      "tooltip": "80"
+    },
+    "font": {
+      "sans": "\"Inter\", \"IBM Plex Sans Thai\", \"Noto Sans Thai\", system-ui, -apple-system, sans-serif",
+      "mono": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace"
+    }
+  },
+  "semantic": {
+    "light": {
+      "surface.page": "#f8fafc",
+      "surface.card": "#ffffff",
+      "surface.subtle": "#f1f5f9",
+      "surface.elevated": "#ffffff",
+      "border.subtle": "#e2e8f0",
+      "border.strong": "#cbd5e1",
+      "fg.primary": "#0f172a",
+      "fg.secondary": "#475569",
+      "fg.muted": "#475569",
+      "fg.inverse": "#ffffff",
+      "accent": "#4f46e5",
+      "accent.hover": "#4338ca",
+      "accent.subtle": "#eef2ff",
+      "accent.fg": "#ffffff",
+      "success": "#047857",
+      "warning": "#b45309",
+      "danger": "#e11d48",
+      "danger.hover": "#be123c",
+      "info": "#0369a1"
+    },
+    "dark": {
+      "surface.page": "#090d16",
+      "surface.card": "#111827",
+      "surface.subtle": "#1e293b",
+      "surface.elevated": "#172033",
+      "border.subtle": "#1f2937",
+      "border.strong": "#334155",
+      "fg.primary": "#f8fafc",
+      "fg.secondary": "#cbd5e1",
+      "fg.muted": "#94a3b8",
+      "fg.inverse": "#0f172a",
+      "accent": "#4f46e5",
+      "accent.hover": "#6366f1",
+      "accent.subtle": "#1e1b4b",
+      "accent.fg": "#ffffff",
+      "success": "#34d399",
+      "warning": "#fbbf24",
+      "danger": "#f43f5e",
+      "danger.hover": "#fb7185",
+      "info": "#38bdf8"
+    },
+    "game": {
+      "hp.high": "#10b981",
+      "hp.mid": "#f59e0b",
+      "hp.low": "#f43f5e",
+      "mp.fill": "#0ea5e9",
+      "stamina.fill": "#fbbf24",
+      "rarity.common": "#94a3b8",
+      "rarity.uncommon": "#34d399",
+      "rarity.rare": "#38bdf8",
+      "rarity.epic": "#a855f7",
+      "rarity.legend": "#fbbf24"
+    }
+  },
+  "density": {
+    "spacious": {
+      "padding": "24px",
+      "rowHeight": "52px",
+      "fontSize": "16px"
+    },
+    "comfortable": {
+      "padding": "16px",
+      "rowHeight": "44px",
+      "fontSize": "14px"
+    },
+    "compact": {
+      "padding": "10px",
+      "rowHeight": "34px",
+      "fontSize": "13px"
+    },
+    "hud-dense": {
+      "padding": "8px",
+      "rowHeight": "32px",
+      "fontSize": "12px"
+    }
+  },
+  "themes": [
+    {
+      "name": "cyber",
+      "label": "Cyber Neon",
+      "light": {
+        "accent": "#0e7490",
+        "accent.hover": "#155e75",
+        "accent.subtle": "#ecfeff",
+        "accent.fg": "#ffffff"
+      },
+      "dark": {
+        "accent": "#06b6d4",
+        "accent.hover": "#22d3ee",
+        "accent.subtle": "#083344",
+        "accent.fg": "#042f2e"
+      }
+    },
+    {
+      "name": "fantasy",
+      "label": "Arcane Fantasy",
+      "light": {
+        "accent": "#7e22ce",
+        "accent.hover": "#6b21a8",
+        "accent.subtle": "#faf5ff",
+        "accent.fg": "#ffffff"
+      },
+      "dark": {
+        "accent": "#9333ea",
+        "accent.hover": "#a855f7",
+        "accent.subtle": "#3b0764",
+        "accent.fg": "#ffffff"
+      }
+    },
+    {
+      "name": "indigo",
+      "label": "Indigo Craft",
+      "light": {
+        "accent": "#4f46e5",
+        "accent.hover": "#4338ca",
+        "accent.subtle": "#eef2ff",
+        "accent.fg": "#ffffff"
+      },
+      "dark": {
+        "accent": "#4f46e5",
+        "accent.hover": "#6366f1",
+        "accent.subtle": "#1e1b4b",
+        "accent.fg": "#ffffff"
+      }
+    },
+    {
+      "name": "minimal",
+      "label": "Minimal Slate",
+      "light": {
+        "accent": "#0f172a",
+        "accent.hover": "#1e293b",
+        "accent.subtle": "#f1f5f9",
+        "accent.fg": "#ffffff"
+      },
+      "dark": {
+        "accent": "#e2e8f0",
+        "accent.hover": "#f8fafc",
+        "accent.subtle": "#1e293b",
+        "accent.fg": "#0f172a"
+      }
+    }
+  ]
+}

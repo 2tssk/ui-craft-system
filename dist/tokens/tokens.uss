@@ -1,0 +1,32 @@
+/* AUTO-GENERATED Unity UI Toolkit USS Variables */
+:root {
+  --surface-page: #090d16;
+  --surface-card: #111827;
+  --surface-subtle: #1e293b;
+  --surface-elevated: #172033;
+  --border-subtle: #1f2937;
+  --border-strong: #334155;
+  --fg-primary: #f8fafc;
+  --fg-secondary: #cbd5e1;
+  --fg-muted: #94a3b8;
+  --fg-inverse: #0f172a;
+  --accent: #4f46e5;
+  --accent-hover: #6366f1;
+  --accent-subtle: #1e1b4b;
+  --accent-fg: #ffffff;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #f43f5e;
+  --danger-hover: #fb7185;
+  --info: #38bdf8;
+  --game-hp-high: #10b981;
+  --game-hp-mid: #f59e0b;
+  --game-hp-low: #f43f5e;
+  --game-mp-fill: #0ea5e9;
+  --game-stamina-fill: #fbbf24;
+  --game-rarity-common: #94a3b8;
+  --game-rarity-uncommon: #34d399;
+  --game-rarity-rare: #38bdf8;
+  --game-rarity-epic: #a855f7;
+  --game-rarity-legend: #fbbf24;
+}

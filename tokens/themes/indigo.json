@@ -1,0 +1,16 @@
+{
+  "name": "indigo",
+  "label": "Indigo Craft",
+  "light": {
+    "accent": "#4f46e5",
+    "accent.hover": "#4338ca",
+    "accent.subtle": "#eef2ff",
+    "accent.fg": "#ffffff"
+  },
+  "dark": {
+    "accent": "#4f46e5",
+    "accent.hover": "#6366f1",
+    "accent.subtle": "#1e1b4b",
+    "accent.fg": "#ffffff"
+  }
+}

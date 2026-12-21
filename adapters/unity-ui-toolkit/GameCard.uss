@@ -1,0 +1,31 @@
+/* adapters/unity-ui-toolkit/GameCard.uss
+   Import dist/tokens/tokens.uss first in your Unity UI Builder panel */
+.surface-card {
+  background-color: var(--surface-card);
+  border-color: var(--border-subtle);
+  border-width: 1px;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.hp-bar-track {
+  background-color: var(--surface-subtle);
+  border-radius: 9999px;
+  height: 16px;
+  overflow: hidden;
+}
+
+.hp-bar-fill {
+  background-color: var(--game-hp-high);
+  height: 100%;
+  transition-property: width, background-color;
+  transition-duration: 200ms;
+}
+
+.hp-bar-fill--warning {
+  background-color: var(--game-hp-mid);
+}
+
+.hp-bar-fill--critical {
+  background-color: var(--game-hp-low);
+}

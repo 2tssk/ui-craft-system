@@ -1,0 +1,58 @@
+// templates/web/portfolio-schema.js
+// Standard Portfolio Project Schema & sample projects across Web, System, Game, and Tool
+export const PORTFOLIO_PROJECTS = [
+  {
+    id: 'ui-craft',
+    title: 'UI Craft System v2.0',
+    category: 'tool',
+    year: 2026,
+    role: 'Design Systems Architect',
+    summary: 'ระบบ Design Token 3 ชั้นและ Template Hub ที่คอมไพล์จาก JSON เดียวไปยัง Web CSS, Unity USS และ Godot 4',
+    problem: 'การเปลี่ยนธีมหรือย้ายงานจากเว็บไปเป็นระบบหลังบ้านและเกมต้องเขียน UI ใหม่ซ้ำซ้อน',
+    solution: 'แยกสถาปัตยกรรม 4 ชั้น (Primitive -> Semantic -> Component/Headless -> Domain Templates)',
+    metrics: [
+      { label: 'Targets', value: '4' },
+      { label: 'Themes', value: '4' },
+      { label: 'Deps', value: '0' },
+    ],
+    techStack: ['W3C Tokens', 'Node.js', 'CSS Container Queries', 'Web Components'],
+    links: { live: '#overview', repo: '#' },
+    highlights: ['WCAG AA Contrast Audit อัตโนมัติ', 'รองรับภาษาไทยเต็มรูปแบบ (line-height 1.35+)'],
+  },
+  {
+    id: 'itsm-console',
+    title: 'Enterprise ITSM Workflow Console',
+    category: 'system',
+    year: 2026,
+    role: 'Lead Frontend Engineer',
+    summary: 'ตารางข้อมูลความหนาแน่นสูงและ Kanban Board ที่มี State Transition Rules และ SLA Escalation',
+    problem: 'เจ้าหน้าที่พลาด SLA และปิด Ticket ข้ามขั้นตอนเพราะ UI ไม่บังคับกฎ',
+    solution: 'ใช้ Headless Transition Engine, Optimistic UI, Tabular Numbers และ Bulk Action Bar',
+    metrics: [
+      { label: 'Rows', value: '10,000+' },
+      { label: 'INP', value: '<100ms' },
+      { label: 'SLA Alert', value: '3 Levels' },
+    ],
+    techStack: ['Data Pipeline', 'Kanban Engine', 'A11y Focus Trap'],
+    links: { live: '#enterprise', repo: '#' },
+    highlights: ['ห้ามข้ามสถานะ New -> Closed โดยไม่ผ่าน Resolved', 'รองรับ Density Mode (Compact / Comfortable)'],
+  },
+  {
+    id: 'arpg-hud',
+    title: 'Action RPG Dual-Layer HUD Kit',
+    category: 'game',
+    year: 2026,
+    role: 'Game UI Engineer',
+    summary: 'ชุด Game HUD แยกชั้น DOM Overlay กับ Canvas Math พร้อม Delayed Damage Ghost Bar และ Cooldown Sweep',
+    problem: 'แถบเลือดแข็งทื่อและตัวหนังสือภาษาไทยบน Canvas อ่านยาก',
+    solution: 'ใช้ SmoothStatBar exponential decay + conic-gradient cooldown + Inventory Stat Diff',
+    metrics: [
+      { label: 'Frame Budget', value: '<2ms' },
+      { label: 'Hotbar Slots', value: '8' },
+      { label: 'Audio', value: 'Web Audio' },
+    ],
+    techStack: ['HTML5 Overlay', 'SmoothStatBar', 'Godot 4', 'Unity USS'],
+    links: { live: '#game-hud', repo: '#' },
+    highlights: ['Zero external audio files', 'เปรียบเทียบค่า Stat ไอเทมแบบเรียลไทม์'],
+  },
+];

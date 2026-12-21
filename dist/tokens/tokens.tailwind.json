@@ -1,0 +1,25 @@
+{
+  "colors": {
+    "page": "var(--surface-page)",
+    "card": "var(--surface-card)",
+    "subtle": "var(--surface-subtle)",
+    "elevated": "var(--surface-elevated)",
+    "accent": "var(--accent)",
+    "accent-hover": "var(--accent-hover)",
+    "accent-subtle": "var(--accent-subtle)",
+    "success": "var(--success)",
+    "warning": "var(--warning)",
+    "danger": "var(--danger)",
+    "info": "var(--info)"
+  },
+  "borderColor": {
+    "subtle": "var(--border-subtle)",
+    "strong": "var(--border-strong)"
+  },
+  "textColor": {
+    "main": "var(--fg-primary)",
+    "secondary": "var(--fg-secondary)",
+    "muted": "var(--fg-muted)",
+    "inverse": "var(--fg-inverse)"
+  }
+}

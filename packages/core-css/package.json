@@ -1,0 +1,10 @@
+{
+  "name": "@ui-craft/core-css",
+  "version": "2.0.0",
+  "type": "module",
+  "exports": {
+    "./tokens.css": "./tokens.css",
+    "./reset.css": "./reset.css",
+    "./utilities.css": "./utilities.css"
+  }
+}

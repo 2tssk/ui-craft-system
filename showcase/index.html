@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="th" class="dark" data-theme="indigo" data-density="comfortable">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UI Craft System v2.0 — Live Interactive Showcase Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../packages/core-css/tokens.css" />
+  <link rel="stylesheet" href="../packages/core-css/reset.css" />
+  <link rel="stylesheet" href="../packages/core-css/utilities.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <div>
+          <strong class="brand-title">UI Craft System</strong>
+          <span class="brand-sub">v2.0 Blueprint Hub</span>
+        </div>
+      </div>
+
+      <nav class="tabs" role="tablist" aria-label="หมวดหมู่ตัวอย่าง">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-action="switch-tab" data-tab="overview">Web &amp; Portfolio</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="enterprise">Enterprise &amp; ITSM</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="game">Game HUD</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="tokens">Tokens &amp; Adapters</button>
+      </nav>
+
+      <div class="controls">
+        <select id="themeSelect" class="control-select" aria-label="เลือกธีมสี">
+          <option value="indigo">Indigo</option>
+          <option value="cyber">Cyber</option>
+          <option value="fantasy">Fantasy</option>
+          <option value="minimal">Minimal</option>
+        </select>
+        <select id="densitySelect" class="control-select" aria-label="เลือกความหนาแน่น UI">
+          <option value="spacious">Spacious</option>
+          <option value="comfortable" selected>Comfortable</option>
+          <option value="compact">Compact</option>
+          <option value="hud-dense">HUD Dense</option>
+        </select>
+        <button class="btn btn-secondary btn-icon" data-action="toggle-sound" id="soundToggleBtn" aria-label="เปิดหรือปิดเสียง UI" title="เสียง UI">🔇</button>
+        <button class="btn btn-secondary btn-icon" data-action="toggle-mode" id="modeToggleBtn" aria-label="สลับโหมดสว่างหรือมืด" title="Dark / Light">☀️</button>
+        <button class="btn btn-secondary" data-action="open-command" aria-label="เปิด Command Palette">⌘K</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="appRoot" class="main-container">
+    <!-- TAB 1: WEB & PORTFOLIO -->
+    <section id="panel-overview" class="tab-panel active" role="tabpanel">
+      <div class="hero surface-card">
+        <span class="badge badge-accent">Design System · Cross-Platform v2.0</span>
+        <h1>ระบบออกแบบ 4 ชั้น ที่ใช้ได้ทั้งเว็บ ระบบองค์กร และเกม</h1>
+        <p class="hero-sub">
+          สร้างครั้งเดียวจาก W3C Design Tokens แล้วคอมไพล์เป็น CSS Variables, Unity USS และ Godot 4 Theme
+          พร้อม Headless Logic ไร้ไลบรารีภายนอก รองรับภาษาไทยเต็มรูปแบบและ WCAG AA
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-action="open-modal">เปิด A11y Modal</button>
+          <button class="btn btn-secondary" data-action="push-toast" data-type="success">ทดสอบ Toast Queue</button>
+          <button class="btn btn-ghost" data-action="switch-tab" data-tab="game">ลองเล่น Game HUD →</button>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <h2>Responsive Viewport Previewer</h2>
+        <div class="viewport-bar" role="group" aria-label="เลือกขนาดหน้าจอจำลอง">
+          <button class="btn btn-secondary active" data-action="set-viewport" data-size="desktop">Desktop</button>
+          <button class="btn btn-secondary" data-action="set-viewport" data-size="tablet">Tablet (768px)</button>
+          <button class="btn btn-secondary" data-action="set-viewport" data-size="mobile">Mobile (375px)</button>
+        </div>
+      </div>
+
+      <div id="previewFrame" class="preview-frame preview-desktop">
+        <div id="portfolioGrid" class="portfolio-grid"></div>
+      </div>
+
+      <div class="surface-card mt-6">
+        <h3>ตัวอย่าง Primitives (Web Components + Button Matrix)</h3>
+        <div class="primitive-row mt-4">
+          <button class="btn btn-primary" data-action="push-toast" data-type="info">Primary</button>
+          <button class="btn btn-secondary" data-action="push-toast" data-type="warning">Secondary</button>
+          <button class="btn btn-ghost" data-action="push-toast" data-type="info">Ghost</button>
+          <button class="btn btn-danger" data-action="push-toast" data-type="error">Danger</button>
+          <ui-button variant="primary">Custom &lt;ui-button&gt;</ui-button>
+          <ui-badge tone="accent">Accent</ui-badge>
+          <ui-badge tone="success">PASS AA</ui-badge>
+          <ui-badge tone="warning">SLA Warn</ui-badge>
+          <ui-badge tone="danger">Breached</ui-badge>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: ENTERPRISE & ITSM -->
+    <section id="panel-enterprise" class="tab-panel" role="tabpanel" hidden>
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div class="surface-card mt-6">
+        <div class="toolbar">
+          <div>
+            <h2>ITSM Ticket Data Table</h2>
+            <p class="muted">Pipeline: Filter → Search → Sort → Paginate พร้อม Tabular Numbers</p>
+          </div>
+          <div class="toolbar-actions">
+            <input id="ticketSearch" class="search-input" type="search" placeholder="ค้นหารหัส, หัวข้อ หรือผู้รับผิดชอบ..." aria-label="ค้นหา Ticket" />
+            <select id="statusFilter" class="control-select" aria-label="กรองตามสถานะ">
+              <option value="all">ทุกสถานะ</option>
+              <option value="new">New</option>
+              <option value="in_progress">In Progress</option>
+              <option value="resolved">Resolved</option>
+              <option value="closed">Closed</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="bulkBar" class="bulk-bar" hidden>
+          <span id="bulkCount">เลือกแล้ว 0 รายการ</span>
+          <div class="bulk-actions">
+            <button class="btn btn-secondary" data-action="bulk-clear">ยกเลิก</button>
+            <button class="btn btn-primary" data-action="bulk-export">Export CSV</button>
+          </div>
+        </div>
+
+        <div class="table-wrap mt-4">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="col-check"><input type="checkbox" id="selectAllRows" aria-label="เลือกทั้งหมด" /></th>
+                <th><button class="sort-btn" data-action="sort-tickets" data-key="id">รหัส ↕</button></th>
+                <th>หัวข้อ</th>
+                <th>ผู้รับผิดชอบ</th>
+                <th>สถานะ</th>
+                <th>SLA</th>
+                <th class="num-cell"><button class="sort-btn" data-action="sort-tickets" data-key="latencyMs">Latency (ms) ↕</button></th>
+              </tr>
+            </thead>
+            <tbody id="ticketTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="surface-card mt-6">
+        <div class="toolbar">
+          <div>
+            <h2>Workflow Kanban Engine</h2>
+            <p class="muted">บังคับ Transition Rules: New → In Progress → Resolved → Closed (ห้ามข้ามขั้นตอน)</p>
+          </div>
+        </div>
+        <div id="kanbanBoard" class="kanban-grid mt-4"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: GAME HUD -->
+    <section id="panel-game" class="tab-panel" role="tabpanel" hidden>
+      <div class="game-layout">
+        <div class="surface-card hud-stage">
+          <div class="hud-header">
+            <h2>Action RPG Dual-Layer HUD</h2>
+            <span class="badge badge-accent">SmoothStatBar + Cooldown Sweep</span>
+          </div>
+
+          <div class="stat-bars mt-4">
+            <div class="stat-row">
+              <div class="stat-label">
+                <span>HP (Delayed Damage Ghost Bar)</span>
+                <span id="hpValueText" class="tabular-nums">100 / 100</span>
+              </div>
+              <div class="bar-track" role="progressbar" aria-label="พลังชีวิต">
+                <div id="hpGhostFill" class="bar-ghost"></div>
+                <div id="hpMainFill" class="bar-fill bar-hp"></div>
+              </div>
+            </div>
+
+            <div class="stat-row mt-4">
+              <div class="stat-label">
+                <span>MP (Resource Pool)</span>
+                <span id="mpValueText" class="tabular-nums">80 / 100</span>
+              </div>
+              <div class="bar-track" role="progressbar" aria-label="มานา">
+                <div id="mpMainFill" class="bar-fill bar-mp"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hud-actions mt-4">
+            <button class="btn btn-danger" data-action="game-damage">โดนดาเมจ (-22 HP)</button>
+            <button class="btn btn-primary" data-action="game-heal">ฮีล (+18 HP)</button>
+            <button class="btn btn-secondary" data-action="game-restore-mp">ฟื้นฟู MP (+30)</button>
+          </div>
+
+          <div class="mt-6">
+            <h3>Skill Hotbar (State Machine: Ready / Cooldown / Out of MP / Locked)</h3>
+            <div id="hotbarGrid" class="hotbar-grid mt-3"></div>
+          </div>
+        </div>
+
+        <div class="surface-card">
+          <h2>Inventory Stat Comparison</h2>
+          <p class="muted">คลิกเลือกไอเทมเพื่อเปรียบเทียบค่าสถานะกับของที่สวมใส่อยู่</p>
+          <div id="equippedSummary" class="surface-subtle equipped-box mt-4"></div>
+          <div id="inventoryList" class="inventory-list mt-4"></div>
+          <div id="statDiffPanel" class="stat-diff mt-4"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: TOKENS & ADAPTERS -->
+    <section id="panel-tokens" class="tab-panel" role="tabpanel" hidden>
+      <div class="surface-card">
+        <h2>Semantic Token Swatches</h2>
+        <p class="muted">เปลี่ยนธีมหรือโหมด Dark/Light ด้านบนเพื่อดูสีอัปเดตแบบเรียลไทม์</p>
+        <div id="swatchGrid" class="swatch-grid mt-4"></div>
+      </div>
+
+      <div class="adapters-grid mt-6">
+        <div class="surface-card">
+          <h3>Z-Index Governance Scale</h3>
+          <ul class="z-list mt-3">
+            <li><code class="tabular-nums">0</code> Base Content / Game Canvas</li>
+            <li><code class="tabular-nums">10</code> In-Card Floating Badges</li>
+            <li><code class="tabular-nums">20</code> Sticky Table Header</li>
+            <li><code class="tabular-nums">30</code> Global Top Header / Sidebar</li>
+            <li><code class="tabular-nums">40</code> Dropdown / Context Menu</li>
+            <li><code class="tabular-nums">50</code> Modal Backdrop &amp; Dialog</li>
+            <li><code class="tabular-nums">60</code> Nested Drawer inside Modal</li>
+            <li><code class="tabular-nums">70</code> Toast Notification Stack</li>
+            <li><code class="tabular-nums">80</code> Tooltip &amp; Drag Ghost</li>
+          </ul>
+        </div>
+
+        <div class="surface-card">
+          <h3>Multi-Target Build Pipeline</h3>
+          <p class="muted">รัน <code>npm run build:tokens</code> เพื่อคอมไพล์จาก <code>tokens/master.tokens.json</code> ไปยัง:</p>
+          <ul class="target-list mt-3">
+            <li><strong>Web CSS</strong>: <code>dist/tokens/tokens.css</code></li>
+            <li><strong>Unity UI Toolkit</strong>: <code>dist/tokens/tokens.uss</code></li>
+            <li><strong>Godot 4 Engine</strong>: <code>dist/tokens/tokens.godot.json</code></li>
+            <li><strong>Tailwind CSS</strong>: <code>dist/tokens/tokens.tailwind.json</code></li>
+          </ul>
+          <pre class="code-preview mt-4"><code>npm run verify
+# Runs build:tokens, audit:contrast, and node --test</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Accessible Focus-Trapped Modal -->
+  <div id="demoModal" class="modal-backdrop" hidden>
+    <div class="modal-dialog surface-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+      <div class="modal-header">
+        <h2 id="modalTitle">A11y Modal Dialog</h2>
+        <button class="btn btn-ghost btn-icon" data-action="close-modal" aria-label="ปิดหน้าต่าง">✕</button>
+      </div>
+      <p id="modalDesc" class="mt-3 muted">
+        Modal นี้ล็อก Focus Trap ไว้ข้างใน ลองกด <code>Tab</code> / <code>Shift+Tab</code> วนดู หรือกด <code>Esc</code> เพื่อปิด
+        และโฟกัสจะคืนกลับไปยังปุ่มที่กดเปิดโดยอัตโนมัติ
+      </p>
+      <div class="mt-4">
+        <label class="field-label" for="modalInput">ทดสอบ Focus Element</label>
+        <input id="modalInput" class="search-input full-width" type="text" placeholder="พิมพ์ข้อความภาษาไทยทดสอบสระบน ี้ ื้..." />
+      </div>
+      <div class="modal-footer mt-6">
+        <button class="btn btn-secondary" data-action="close-modal">ยกเลิก</button>
+        <button class="btn btn-primary" data-action="confirm-modal">ยืนยัน</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Command Palette (Ctrl+K / Cmd+K) -->
+  <div id="commandModal" class="modal-backdrop" hidden>
+    <div class="modal-dialog surface-card command-dialog" role="dialog" aria-modal="true" aria-label="Command Palette">
+      <input id="commandInput" class="search-input full-width" type="search" placeholder="พิมพ์คำสั่ง (ไทย/English) เช่น game, dark, toast, kanban..." aria-label="ค้นหาคำสั่ง" />
+      <ul id="commandList" class="command-list mt-3" role="listbox"></ul>
+    </div>
+  </div>
+
+  <!-- Toast Stack (max 3 visible) -->
+  <div id="toastStack" class="toast-stack" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

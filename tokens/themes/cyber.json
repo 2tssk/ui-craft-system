@@ -1,0 +1,16 @@
+{
+  "name": "cyber",
+  "label": "Cyber Neon",
+  "light": {
+    "accent": "#0e7490",
+    "accent.hover": "#155e75",
+    "accent.subtle": "#ecfeff",
+    "accent.fg": "#ffffff"
+  },
+  "dark": {
+    "accent": "#06b6d4",
+    "accent.hover": "#22d3ee",
+    "accent.subtle": "#083344",
+    "accent.fg": "#042f2e"
+  }
+}
