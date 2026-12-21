@@ -4,6 +4,7 @@
 .app-shell-demo {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
+  align-items: stretch;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
   background-color: var(--surface-card);
@@ -12,14 +13,26 @@
   min-height: 290px;
 }
 
+.app-shell-demo > #sidebarDemo {
+  display: flex;
+  min-width: 0;
+}
+
 .sidebar {
   width: 240px;
+  height: 100%;
   border-right: 1px solid var(--border-subtle);
   background-color: var(--surface-page);
   display: flex;
   flex-direction: column;
   transition: width var(--duration-base) var(--ease-standard);
   overflow: hidden;
+}
+
+@media (max-width: 960px) and (min-width: 640px) {
+  .sidebar {
+    width: 200px;
+  }
 }
 
 .sidebar.is-collapsed {
@@ -266,7 +279,7 @@
   font-weight: 700;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 639px) {
   .bottom-nav {
     display: flex;
   }
@@ -278,6 +291,7 @@
   }
   .sidebar {
     width: 100%;
+    height: auto;
     border-right: none;
     border-bottom: 1px solid var(--border-subtle);
   }
