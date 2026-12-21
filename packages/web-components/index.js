@@ -87,10 +87,13 @@ class UIBadgeElement extends HTMLElement {
           align-items: center;
           gap: 6px;
           padding: 2px 10px;
-          border-radius: var(--radius-full, 9999px);
+          border-radius: var(--radius-xs, 2px);
           border: 1px solid;
-          font-size: 0.78rem;
+          font-family: var(--font-mono);
+          font-size: 0.7rem;
           font-weight: 600;
+          letter-spacing: 0.04em;
+          text-transform: uppercase;
           line-height: 1.4;
           ${tones[tone] || tones.neutral}
         }

@@ -1,0 +1,16 @@
+{
+  "name": "swiss",
+  "label": "Swiss Red",
+  "light": {
+    "accent": "#c92d1c",
+    "accent.hover": "#a62417",
+    "accent.subtle": "#f9dedb",
+    "accent.fg": "#ffffff"
+  },
+  "dark": {
+    "accent": "#ff4530",
+    "accent.hover": "#ff5c4a",
+    "accent.subtle": "#33120e",
+    "accent.fg": "#0a0a0a"
+  }
+}

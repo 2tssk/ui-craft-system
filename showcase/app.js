@@ -39,7 +39,9 @@ const STATUS_LABELS = {
 const store = createStore({
   tab: 'overview',
   mode: safeStorageGet('uicraft-mode', 'dark'),
-  theme: safeStorageGet('uicraft-theme', 'indigo'),
+  theme: ['industrial', 'swiss', 'tactical', 'mono'].includes(safeStorageGet('uicraft-theme', ''))
+    ? safeStorageGet('uicraft-theme', 'industrial')
+    : 'industrial',
   density: safeStorageGet('uicraft-density', 'comfortable'),
   sound: false,
   viewport: 'desktop',
@@ -97,8 +99,8 @@ function applyAppearance(state) {
   html.dataset.density = state.density;
   document.getElementById('themeSelect').value = state.theme;
   document.getElementById('densitySelect').value = state.density;
-  document.getElementById('modeToggleBtn').textContent = state.mode === 'dark' ? '☀️' : '🌙';
-  document.getElementById('soundToggleBtn').textContent = state.sound ? '🔊' : '🔇';
+  document.getElementById('modeToggleBtn').textContent = state.mode === 'dark' ? 'LHT' : 'DRK';
+  document.getElementById('soundToggleBtn').textContent = state.sound ? 'SFX' : 'OFF';
   UISound.enabled = state.sound;
 }
 
@@ -122,13 +124,13 @@ function renderPortfolio(state) {
 
   const grid = document.getElementById('portfolioGrid');
   grid.innerHTML = PORTFOLIO_PROJECTS.map(
-    (p) => `
+    (p, idx) => `
     <div class="card-wrapper">
-      <article class="surface-card adaptive-card">
+      <article class="adaptive-card">
         <div>
-          <span class="badge badge-accent">${escapeHtml(p.category.toUpperCase())} · ${p.year}</span>
-          <h3 class="mt-3">${escapeHtml(p.title)}</h3>
-          <p class="muted mt-3">${escapeHtml(p.summary)}</p>
+          <div class="eyebrow-tech">0${idx + 1} // ${escapeHtml(p.category.toUpperCase())} · ${p.year}</div>
+          <h3 class="mt-2">${escapeHtml(p.title)}</h3>
+          <p class="muted mt-2">${escapeHtml(p.summary)}</p>
           <div class="metric-row mt-4">
             ${p.metrics
               .map(
@@ -139,7 +141,7 @@ function renderPortfolio(state) {
           </div>
         </div>
         <div>
-          <button class="btn btn-secondary" data-action="push-toast" data-type="info" data-msg="${escapeHtml(p.role)}">ดูรายละเอียด</button>
+          <button class="text-link-btn" data-action="push-toast" data-type="info" data-msg="${escapeHtml(p.role)}">สเปกโครงการ →</button>
         </div>
       </article>
     </div>`
@@ -157,10 +159,10 @@ function renderEnterprise(state) {
   };
 
   document.getElementById('kpiGrid').innerHTML = `
-    <div class="surface-card"><span class="muted">Ticket ทั้งหมด</span><div class="kpi-value">${counts.total}</div></div>
-    <div class="surface-card"><span class="muted">กำลังดำเนินการ</span><div class="kpi-value">${counts.open}</div></div>
-    <div class="surface-card"><span class="muted">SLA Breached</span><div class="kpi-value" style="color:var(--danger)">${counts.breached}</div></div>
-    <div class="surface-card"><span class="muted">Avg Latency</span><div class="kpi-value">${counts.avgLatency.toLocaleString()} ms</div></div>
+    <div class="kpi-cell"><span class="eyebrow-tech">TICKETS // TOTAL</span><div class="kpi-value">${counts.total}</div></div>
+    <div class="kpi-cell"><span class="eyebrow-tech">ACTIVE // OPEN</span><div class="kpi-value">${counts.open}</div></div>
+    <div class="kpi-cell"><span class="eyebrow-tech">SLA // BREACHED</span><div class="kpi-value" style="color:var(--danger)">${counts.breached}</div></div>
+    <div class="kpi-cell"><span class="eyebrow-tech">LATENCY // AVG</span><div class="kpi-value">${counts.avgLatency.toLocaleString()} <span style="font-size:0.85rem;color:var(--fg-muted)">ms</span></div></div>
   `;
 
   const result = runDataPipeline(state.tickets, {

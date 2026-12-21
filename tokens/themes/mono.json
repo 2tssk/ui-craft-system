@@ -1,0 +1,16 @@
+{
+  "name": "mono",
+  "label": "Monochrome",
+  "light": {
+    "accent": "#141414",
+    "accent.hover": "#2c2c2c",
+    "accent.subtle": "#e2e0da",
+    "accent.fg": "#ffffff"
+  },
+  "dark": {
+    "accent": "#f2f2ee",
+    "accent.hover": "#d4d4ce",
+    "accent.subtle": "#222222",
+    "accent.fg": "#0b0b0b"
+  }
+}

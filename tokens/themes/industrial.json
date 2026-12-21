@@ -1,0 +1,16 @@
+{
+  "name": "industrial",
+  "label": "Industrial Orange",
+  "light": {
+    "accent": "#c84100",
+    "accent.hover": "#a83600",
+    "accent.subtle": "#f5dfd4",
+    "accent.fg": "#ffffff"
+  },
+  "dark": {
+    "accent": "#ff5500",
+    "accent.hover": "#ff6a1f",
+    "accent.subtle": "#2e190d",
+    "accent.fg": "#0b0b0b"
+  }
+}

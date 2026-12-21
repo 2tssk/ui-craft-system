@@ -2,61 +2,36 @@
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "primitive": {
     "color": {
-      "slate": {
-        "50": "#f8fafc",
-        "100": "#f1f5f9",
-        "200": "#e2e8f0",
-        "300": "#cbd5e1",
-        "400": "#94a3b8",
-        "500": "#64748b",
-        "600": "#475569",
-        "700": "#334155",
-        "800": "#1e293b",
-        "900": "#0f172a",
-        "950": "#090d16"
+      "neutral": {
+        "0": "#ffffff",
+        "50": "#f5f4f0",
+        "100": "#ecebe7",
+        "200": "#e2e0da",
+        "300": "#cfccc4",
+        "400": "#a3a29c",
+        "500": "#6e6d68",
+        "600": "#555450",
+        "700": "#3f3f3c",
+        "800": "#222222",
+        "850": "#181818",
+        "900": "#141414",
+        "950": "#111111",
+        "1000": "#0b0b0b"
       },
-      "indigo": {
-        "400": "#818cf8",
-        "500": "#6366f1",
-        "600": "#4f46e5",
-        "700": "#4338ca"
+      "signal": {
+        "orange": "#ff5500",
+        "orange-dark": "#c84100",
+        "orange-hover": "#ff6a1f",
+        "swiss-red": "#e63926",
+        "swiss-red-dark": "#c92d1c",
+        "lime": "#b4f000",
+        "lime-hover": "#c9ff24"
       },
-      "emerald": {
-        "400": "#34d399",
-        "500": "#10b981",
-        "600": "#059669",
-        "700": "#047857"
-      },
-      "amber": {
-        "400": "#fbbf24",
-        "500": "#f59e0b",
-        "600": "#d97706",
-        "700": "#b45309"
-      },
-      "rose": {
-        "400": "#fb7185",
-        "500": "#f43f5e",
-        "600": "#e11d48",
-        "700": "#be123c"
-      },
-      "sky": {
-        "400": "#38bdf8",
-        "500": "#0ea5e9",
-        "600": "#0284c7",
-        "700": "#0369a1"
-      },
-      "purple": {
-        "400": "#c084fc",
-        "500": "#a855f7",
-        "600": "#9333ea",
-        "700": "#7e22ce"
-      },
-      "cyan": {
-        "400": "#22d3ee",
-        "500": "#06b6d4",
-        "600": "#0891b2",
-        "700": "#0e7490"
-      }
+      "emerald": { "400": "#34d399", "500": "#10b981", "700": "#047857" },
+      "amber": { "400": "#fbbf24", "500": "#f59e0b", "700": "#b45309" },
+      "rose": { "400": "#fb7185", "500": "#e63926", "600": "#c92d1c", "700": "#a62417" },
+      "sky": { "400": "#38bdf8", "500": "#0ea5e9", "700": "#0369a1" },
+      "purple": { "500": "#9333ea" }
     },
     "space": {
       "0": "0px",
@@ -73,20 +48,20 @@
     },
     "radius": {
       "none": "0px",
-      "xs": "4px",
-      "sm": "6px",
-      "md": "8px",
-      "lg": "12px",
-      "xl": "16px",
-      "2xl": "20px",
+      "xs": "2px",
+      "sm": "2px",
+      "md": "4px",
+      "lg": "4px",
+      "xl": "4px",
+      "2xl": "6px",
       "full": "9999px"
     },
     "duration": {
       "instant": "75ms",
       "fast": "120ms",
-      "base": "200ms",
-      "slow": "320ms",
-      "dramatic": "500ms"
+      "base": "180ms",
+      "slow": "280ms",
+      "dramatic": "450ms"
     },
     "easing": {
       "standard": "cubic-bezier(0.2, 0, 0, 1)",
@@ -106,25 +81,25 @@
       "tooltip": "80"
     },
     "font": {
-      "sans": "\"Inter\", \"IBM Plex Sans Thai\", \"Noto Sans Thai\", system-ui, -apple-system, sans-serif",
+      "sans": "\"Space Grotesk\", \"IBM Plex Sans Thai\", \"Noto Sans Thai\", system-ui, -apple-system, sans-serif",
       "mono": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace"
     }
   },
   "semantic": {
     "light": {
-      "surface.page": "{primitive.color.slate.50}",
-      "surface.card": "#ffffff",
-      "surface.subtle": "{primitive.color.slate.100}",
-      "surface.elevated": "#ffffff",
-      "border.subtle": "{primitive.color.slate.200}",
-      "border.strong": "{primitive.color.slate.300}",
-      "fg.primary": "{primitive.color.slate.900}",
-      "fg.secondary": "{primitive.color.slate.600}",
-      "fg.muted": "{primitive.color.slate.600}",
-      "fg.inverse": "#ffffff",
-      "accent": "{primitive.color.indigo.600}",
-      "accent.hover": "{primitive.color.indigo.700}",
-      "accent.subtle": "#eef2ff",
+      "surface.page": "{primitive.color.neutral.100}",
+      "surface.card": "{primitive.color.neutral.50}",
+      "surface.subtle": "{primitive.color.neutral.200}",
+      "surface.elevated": "{primitive.color.neutral.0}",
+      "border.subtle": "{primitive.color.neutral.300}",
+      "border.strong": "{primitive.color.neutral.900}",
+      "fg.primary": "{primitive.color.neutral.900}",
+      "fg.secondary": "{primitive.color.neutral.700}",
+      "fg.muted": "{primitive.color.neutral.600}",
+      "fg.inverse": "{primitive.color.neutral.50}",
+      "accent": "{primitive.color.signal.orange-dark}",
+      "accent.hover": "#a83600",
+      "accent.subtle": "#f5dfd4",
       "accent.fg": "#ffffff",
       "success": "{primitive.color.emerald.700}",
       "warning": "{primitive.color.amber.700}",
@@ -133,43 +108,43 @@
       "info": "{primitive.color.sky.700}"
     },
     "dark": {
-      "surface.page": "{primitive.color.slate.950}",
-      "surface.card": "#111827",
-      "surface.subtle": "{primitive.color.slate.800}",
-      "surface.elevated": "#172033",
-      "border.subtle": "#1f2937",
-      "border.strong": "{primitive.color.slate.700}",
-      "fg.primary": "{primitive.color.slate.50}",
-      "fg.secondary": "{primitive.color.slate.300}",
-      "fg.muted": "{primitive.color.slate.400}",
-      "fg.inverse": "{primitive.color.slate.900}",
-      "accent": "{primitive.color.indigo.600}",
-      "accent.hover": "{primitive.color.indigo.500}",
-      "accent.subtle": "#1e1b4b",
-      "accent.fg": "#ffffff",
+      "surface.page": "{primitive.color.neutral.950}",
+      "surface.card": "{primitive.color.neutral.850}",
+      "surface.subtle": "{primitive.color.neutral.800}",
+      "surface.elevated": "#1f1f1f",
+      "border.subtle": "#2c2c2c",
+      "border.strong": "#444444",
+      "fg.primary": "#f2f2ee",
+      "fg.secondary": "#b8b8b2",
+      "fg.muted": "#8e8e87",
+      "fg.inverse": "{primitive.color.neutral.1000}",
+      "accent": "{primitive.color.signal.orange}",
+      "accent.hover": "{primitive.color.signal.orange-hover}",
+      "accent.subtle": "#2e190d",
+      "accent.fg": "{primitive.color.neutral.1000}",
       "success": "{primitive.color.emerald.400}",
       "warning": "{primitive.color.amber.400}",
-      "danger": "{primitive.color.rose.500}",
-      "danger.hover": "{primitive.color.rose.400}",
+      "danger": "{primitive.color.signal.swiss-red}",
+      "danger.hover": "#ff5c4a",
       "info": "{primitive.color.sky.400}"
     },
     "game": {
       "hp.high": "{primitive.color.emerald.500}",
       "hp.mid": "{primitive.color.amber.500}",
-      "hp.low": "{primitive.color.rose.500}",
+      "hp.low": "{primitive.color.signal.swiss-red}",
       "mp.fill": "{primitive.color.sky.500}",
       "stamina.fill": "{primitive.color.amber.400}",
-      "rarity.common": "{primitive.color.slate.400}",
+      "rarity.common": "#8e8e87",
       "rarity.uncommon": "{primitive.color.emerald.400}",
       "rarity.rare": "{primitive.color.sky.400}",
       "rarity.epic": "{primitive.color.purple.500}",
-      "rarity.legend": "{primitive.color.amber.400}"
+      "rarity.legend": "{primitive.color.signal.orange}"
     }
   },
   "density": {
-    "spacious": { "padding": "24px", "rowHeight": "52px", "fontSize": "16px" },
-    "comfortable": { "padding": "16px", "rowHeight": "44px", "fontSize": "14px" },
+    "spacious": { "padding": "24px", "rowHeight": "52px", "fontSize": "15px" },
+    "comfortable": { "padding": "16px", "rowHeight": "42px", "fontSize": "14px" },
     "compact": { "padding": "10px", "rowHeight": "34px", "fontSize": "13px" },
-    "hud-dense": { "padding": "8px", "rowHeight": "32px", "fontSize": "12px" }
+    "hud-dense": { "padding": "8px", "rowHeight": "30px", "fontSize": "12px" }
   }
 }
