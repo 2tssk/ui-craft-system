@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UI Craft System v2.0 — Redirecting…</title>
+  <meta http-equiv="refresh" content="0; url=./showcase/" />
+  <style>
+    html, body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background-color: #090d16;
+      color: #f8fafc;
+      font-family: "Inter", "IBM Plex Sans Thai", "Noto Sans Thai", system-ui, -apple-system, sans-serif;
+      text-align: center;
+      padding: 24px;
+    }
+    a {
+      color: #818cf8;
+      text-decoration: underline;
+    }
+  </style>
+  <script>
+    (function () {
+      var target = './showcase/' + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <main>
+    <p>กำลังนำทางไปยัง <strong>UI Craft System v2.0 Showcase Hub</strong>…</p>
+    <p><a id="fallbackLink" href="./showcase/">คลิกที่นี่หากไม่เปลี่ยนหน้าอัตโนมัติ</a></p>
+  </main>
+  <script>
+    var link = document.getElementById('fallbackLink');
+    if (link) link.href = './showcase/' + window.location.search + window.location.hash;
+  </script>
+</body>
+</html>
