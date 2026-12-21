@@ -1,0 +1,9 @@
+{
+  "name": "@ui-craft/graphics-kit",
+  "version": "3.0.0",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  }
+}
