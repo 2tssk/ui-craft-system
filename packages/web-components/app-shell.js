@@ -15,6 +15,7 @@ export function mountSidebar(container, { items = [], activeId = '', onSelect = 
           <button type="button" class="btn btn-ghost btn-icon" data-sb-toggle aria-label="พับหรือขยายเมนู">${collapsed ? '»' : '«'}</button>
         </div>
         <div class="sidebar-group-label">WORKSPACE</div>
+        <nav class="sidebar-nav" aria-label="Workspace menu">
         ${items
           .map((item) => {
             const active = item.id === current;
@@ -42,6 +43,7 @@ export function mountSidebar(container, { items = [], activeId = '', onSelect = 
             `;
           })
           .join('')}
+        </nav>
         <div class="sidebar-foot">
           <span class="eyebrow-tech sidebar-label">STATUS: ONLINE</span>
         </div>

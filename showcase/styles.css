@@ -1066,7 +1066,7 @@
     width: 100%;
   }
   .main-container {
-    padding: var(--space-5) var(--space-4);
+    padding: var(--space-5) var(--space-4) 84px;
   }
   .search-input {
     min-width: 0;
